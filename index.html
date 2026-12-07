@@ -50,7 +50,7 @@
         <div class="header-container">
             <div class="header-title">
                 <h2>⚽ Previsões Monte Carlo</h2>
-                <p class="update">Última atualização: 06/12/2026 21:56:24 UTC</p>
+                <p class="update">Última atualização: 07/12/2026 03:35:29 UTC</p>
             </div>
             <div>
                 <a href="backtest.html" class="btn-backtest">📊 Ver Backtest & Desempenho</a>
@@ -60,10 +60,10 @@
 
         <div class="filter-container">
             <select id="dataFilter" onchange="filtrarTabela()">
-                <option value="">Todas as Datas</option><option value="06/12/2026">06/12/2026</option><option value="07/12/2026">07/12/2026</option><option value="08/12/2026">08/12/2026</option><option value="09/12/2026">09/12/2026</option><option value="10/12/2026">10/12/2026</option>
+                <option value="">Todas as Datas</option><option value="07/12/2026">07/12/2026</option><option value="08/12/2026">08/12/2026</option><option value="09/12/2026">09/12/2026</option><option value="10/12/2026">10/12/2026</option><option value="11/12/2026">11/12/2026</option>
             </select>
             <select id="ligaFilter" onchange="filtrarTabela()">
-                <option value="">Todas as Ligas</option><option value="Categoría Primera A">Categoría Primera A</option><option value="Champions League">Champions League</option><option value="Championship">Championship</option><option value="Conference League">Conference League</option><option value="Copa Colombia">Copa Colombia</option><option value="Danish Superliga">Danish Superliga</option><option value="Ekstraklasa">Ekstraklasa</option><option value="Emperor Cup">Emperor Cup</option><option value="Europa League">Europa League</option><option value="FA Cup">FA Cup</option><option value="Girabola">Girabola</option><option value="International Friendly Games">International Friendly Games</option><option value="K League 1">K League 1</option><option value="La Liga">La Liga</option><option value="League One">League One</option><option value="Liga F">Liga F</option><option value="Liga ID 100">Liga ID 100</option><option value="Liga ID 102">Liga ID 102</option><option value="Liga ID 105">Liga ID 105</option><option value="Liga ID 107">Liga ID 107</option><option value="Liga ID 108">Liga ID 108</option><option value="Liga ID 118">Liga ID 118</option><option value="Liga MX Apertura">Liga MX Apertura</option><option value="Liga Portugal 2">Liga Portugal 2</option><option value="Liga Portugal Betclic">Liga Portugal Betclic</option><option value="Liga Profesional de Fútbol">Liga Profesional de Fútbol</option><option value="Ligue 2">Ligue 2</option><option value="MLS">MLS</option><option value="National League">National League</option><option value="Nigeria Premier Football League">Nigeria Premier Football League</option><option value="Parva Liga">Parva Liga</option><option value="Puchar Polski">Puchar Polski</option><option value="Saudi Pro League">Saudi Pro League</option><option value="Scottish Premiership">Scottish Premiership</option><option value="Segunda División">Segunda División</option><option value="Serie A">Serie A</option><option value="Stoiximan Super League">Stoiximan Super League</option><option value="Superliga">Superliga</option><option value="Trendyol Super Lig">Trendyol Super Lig</option><option value="Tunisian Ligue Professionnelle 1">Tunisian Ligue Professionnelle 1</option>
+                <option value="">Todas as Ligas</option><option value="2. Bundesliga">2. Bundesliga</option><option value="Austrian Bundesliga">Austrian Bundesliga</option><option value="Botola Pro">Botola Pro</option><option value="Bundesliga">Bundesliga</option><option value="Categoría Primera A">Categoría Primera A</option><option value="Challenger Pro League">Challenger Pro League</option><option value="Champions League">Champions League</option><option value="Championship">Championship</option><option value="Conference League">Conference League</option><option value="Copa Colombia">Copa Colombia</option><option value="Danish Superliga">Danish Superliga</option><option value="Ekstraklasa">Ekstraklasa</option><option value="Emperor Cup">Emperor Cup</option><option value="Europa League">Europa League</option><option value="FA Cup">FA Cup</option><option value="Girabola">Girabola</option><option value="International Friendly Games">International Friendly Games</option><option value="K League 1">K League 1</option><option value="La Liga">La Liga</option><option value="League One">League One</option><option value="Liga 3">Liga 3</option><option value="Liga F">Liga F</option><option value="Liga ID 100">Liga ID 100</option><option value="Liga ID 102">Liga ID 102</option><option value="Liga ID 104">Liga ID 104</option><option value="Liga ID 105">Liga ID 105</option><option value="Liga ID 107">Liga ID 107</option><option value="Liga ID 108">Liga ID 108</option><option value="Liga ID 115">Liga ID 115</option><option value="Liga ID 116">Liga ID 116</option><option value="Liga ID 117">Liga ID 117</option><option value="Liga ID 118">Liga ID 118</option><option value="Liga Portugal 2">Liga Portugal 2</option><option value="Liga Portugal Betclic">Liga Portugal Betclic</option><option value="Ligue 1">Ligue 1</option><option value="Ligue 2">Ligue 2</option><option value="MLS">MLS</option><option value="National League">National League</option><option value="Nigeria Premier Football League">Nigeria Premier Football League</option><option value="Parva Liga">Parva Liga</option><option value="Pro League">Pro League</option><option value="Puchar Polski">Puchar Polski</option><option value="Saudi Pro League">Saudi Pro League</option><option value="Scottish Premiership">Scottish Premiership</option><option value="Segunda División">Segunda División</option><option value="Serie A">Serie A</option><option value="Stoiximan Super League">Stoiximan Super League</option><option value="Superliga">Superliga</option><option value="Trendyol Super Lig">Trendyol Super Lig</option><option value="Tunisian Ligue Professionnelle 1">Tunisian Ligue Professionnelle 1</option>
             </select>
             <input type="text" id="searchFilter" onkeyup="filtrarTabela()" placeholder="Filtrar equipa...">
             <div class="checkbox-container">
@@ -85,555 +85,507 @@
                 </thead>
                 <tbody>
                     
-        <tr data-liga="Liga Profesional de Fútbol" data-data="06/12/2026" data-baixa-confianca="0">
-            <td data-value="1796594400"><b>06/12/2026 22:00</b></td>
-            <td><span class="badge-liga">Liga Profesional de Fútbol</span></td>
-            <td>River Plate vs CA Independiente  <small>(v2 · adjusted)</small></td>
-            <td data-value="37.99" style="color: #212529; font-weight: bold;">38.0%</td>
-            <td data-value="41.65" style="color: #212529; font-weight: bold;">41.6%</td>
-        </tr>
-        
-        <tr data-liga="MLS" data-data="06/12/2026" data-baixa-confianca="0">
-            <td data-value="1796599800"><b>06/12/2026 23:30</b></td>
-            <td><span class="badge-liga">MLS</span></td>
-            <td>Vancouver Whitecaps vs San Jose Earthquakes  <small>(v2 · adjusted)</small></td>
-            <td data-value="65.98" style="color: #28a745; font-weight: bold;">66.0%</td>
-            <td data-value="60.8" style="color: #28a745; font-weight: bold;">60.8%</td>
-        </tr>
-        
-        <tr data-liga="Categoría Primera A" data-data="06/12/2026" data-baixa-confianca="0">
-            <td data-value="1796599800"><b>06/12/2026 23:30</b></td>
-            <td><span class="badge-liga">Categoría Primera A</span></td>
-            <td>Once Caldas vs Independiente Santa Fe  <small>(v2 · adjusted)</small></td>
-            <td data-value="36.04" style="color: #212529; font-weight: bold;">36.0%</td>
-            <td data-value="42.62" style="color: #212529; font-weight: bold;">42.6%</td>
-        </tr>
-        
-        <tr data-liga="Categoría Primera A" data-data="06/12/2026" data-baixa-confianca="0">
-            <td data-value="1796599800"><b>06/12/2026 23:30</b></td>
-            <td><span class="badge-liga">Categoría Primera A</span></td>
-            <td>Independiente Medellín vs Atlético Nacional  <small>(v2 · adjusted)</small></td>
-            <td data-value="45.32" style="color: #212529; font-weight: bold;">45.3%</td>
-            <td data-value="50.51" style="color: #212529; font-weight: bold;">50.5%</td>
-        </tr>
-        
-        <tr data-liga="Liga Profesional de Fútbol" data-data="07/12/2026" data-baixa-confianca="0">
-            <td data-value="1796605200"><b>07/12/2026 01:00</b></td>
-            <td><span class="badge-liga">Liga Profesional de Fútbol</span></td>
-            <td>Rosario Central vs Boca Juniors  <small>(v2 · adjusted)</small></td>
-            <td data-value="37.75" style="color: #212529; font-weight: bold;">37.8%</td>
-            <td data-value="43.62" style="color: #212529; font-weight: bold;">43.6%</td>
-        </tr>
-        
-        <tr data-liga="Liga MX Apertura" data-data="07/12/2026" data-baixa-confianca="0">
-            <td data-value="1796609220"><b>07/12/2026 02:07</b></td>
-            <td><span class="badge-liga">Liga MX Apertura</span></td>
-            <td>CD Guadalajara vs CF Monterrey  <small>(v2 · adjusted)</small></td>
-            <td data-value="52.91" style="color: #212529; font-weight: bold;">52.9%</td>
-            <td data-value="56.34" style="color: #212529; font-weight: bold;">56.3%</td>
-        </tr>
-        
         <tr data-liga="Saudi Pro League" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796650800"><b>07/12/2026 13:40</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Abha vs Al-Kholood  <small>(v2 · adjusted)</small></td>
-            <td data-value="60.71" style="color: #28a745; font-weight: bold;">60.7%</td>
-            <td data-value="60.16" style="color: #28a745; font-weight: bold;">60.2%</td>
+            <td data-value="60.9" style="color: #28a745; font-weight: bold;">60.9%</td>
+            <td data-value="60.17" style="color: #28a745; font-weight: bold;">60.2%</td>
         </tr>
         
         <tr data-liga="Liga ID 107" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796652000"><b>07/12/2026 14:00</b></td>
             <td><span class="badge-liga">Liga ID 107</span></td>
             <td>Mardin 1969 Spor vs Sarıyer  <small>(v2 · adjusted)</small></td>
-            <td data-value="49.48" style="color: #212529; font-weight: bold;">49.5%</td>
-            <td data-value="53.64" style="color: #212529; font-weight: bold;">53.6%</td>
+            <td data-value="50.24" style="color: #212529; font-weight: bold;">50.2%</td>
+            <td data-value="54.13" style="color: #212529; font-weight: bold;">54.1%</td>
         </tr>
         
         <tr data-liga="Liga ID 107" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796652000"><b>07/12/2026 14:00</b></td>
             <td><span class="badge-liga">Liga ID 107</span></td>
             <td>Iğdır FK vs Sivasspor  <small>(v2 · adjusted)</small></td>
-            <td data-value="50.93" style="color: #212529; font-weight: bold;">50.9%</td>
-            <td data-value="53.62" style="color: #212529; font-weight: bold;">53.6%</td>
+            <td data-value="51.33" style="color: #212529; font-weight: bold;">51.3%</td>
+            <td data-value="54.01" style="color: #212529; font-weight: bold;">54.0%</td>
         </tr>
         
         <tr data-liga="Superliga" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796655600"><b>07/12/2026 15:00</b></td>
             <td><span class="badge-liga">Superliga</span></td>
-            <td>Sepsi OSK Sfântu Gheorghe vs FC Corvinul Hunedoara  <small>(v2 · adjusted)</small></td>
-            <td data-value="49.71" style="color: #212529; font-weight: bold;">49.7%</td>
-            <td data-value="52.64" style="color: #212529; font-weight: bold;">52.6%</td>
+            <td>ACS Sepsi OSK Sfântu Gheorghe vs FC Corvinul Hunedoara  <small>(v2 · adjusted)</small></td>
+            <td data-value="49.55" style="color: #212529; font-weight: bold;">49.5%</td>
+            <td data-value="52.48" style="color: #212529; font-weight: bold;">52.5%</td>
         </tr>
         
         <tr data-liga="Segunda División" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796656500"><b>07/12/2026 15:15</b></td>
             <td><span class="badge-liga">Segunda División</span></td>
             <td>Burgos Club de Fútbol vs Cádiz  <small>(v2 · adjusted)</small></td>
-            <td data-value="56.25" style="color: #212529; font-weight: bold;">56.2%</td>
-            <td data-value="58.74" style="color: #212529; font-weight: bold;">58.7%</td>
+            <td data-value="55.11" style="color: #212529; font-weight: bold;">55.1%</td>
+            <td data-value="58.27" style="color: #212529; font-weight: bold;">58.3%</td>
         </tr>
         
         <tr data-liga="Parva Liga" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796659200"><b>07/12/2026 16:00</b></td>
             <td><span class="badge-liga">Parva Liga</span></td>
             <td>Ludogorets vs Cherno More Varna  <small>(v2 · adjusted)</small></td>
-            <td data-value="49.18" style="color: #212529; font-weight: bold;">49.2%</td>
-            <td data-value="50.02" style="color: #212529; font-weight: bold;">50.0%</td>
+            <td data-value="48.8" style="color: #212529; font-weight: bold;">48.8%</td>
+            <td data-value="49.79" style="color: #212529; font-weight: bold;">49.8%</td>
         </tr>
         
         <tr data-liga="Liga ID 107" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796662800"><b>07/12/2026 17:00</b></td>
             <td><span class="badge-liga">Liga ID 107</span></td>
             <td>Fatih Karagümrük vs Vanspor FK  <small>(v2 · adjusted)</small></td>
-            <td data-value="47.06" style="color: #212529; font-weight: bold;">47.1%</td>
-            <td data-value="51.52" style="color: #212529; font-weight: bold;">51.5%</td>
+            <td data-value="48.34" style="color: #212529; font-weight: bold;">48.3%</td>
+            <td data-value="52.41" style="color: #212529; font-weight: bold;">52.4%</td>
         </tr>
         
         <tr data-liga="Liga ID 107" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796662800"><b>07/12/2026 17:00</b></td>
             <td><span class="badge-liga">Liga ID 107</span></td>
             <td>Esenler Erokspor vs Pendikspor  <small>(v2 · adjusted)</small></td>
-            <td data-value="63.08" style="color: #28a745; font-weight: bold;">63.1%</td>
-            <td data-value="59.27" style="color: #212529; font-weight: bold;">59.3%</td>
+            <td data-value="63.8" style="color: #28a745; font-weight: bold;">63.8%</td>
+            <td data-value="59.53" style="color: #212529; font-weight: bold;">59.5%</td>
         </tr>
         
         <tr data-liga="Stoiximan Super League" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796662800"><b>07/12/2026 17:00</b></td>
             <td><span class="badge-liga">Stoiximan Super League</span></td>
             <td>GFS Panetolikos vs APS Atromitos Athinon  <small>(v2 · adjusted)</small></td>
-            <td data-value="45.97" style="color: #212529; font-weight: bold;">46.0%</td>
-            <td data-value="49.14" style="color: #212529; font-weight: bold;">49.1%</td>
+            <td data-value="46.38" style="color: #212529; font-weight: bold;">46.4%</td>
+            <td data-value="49.42" style="color: #212529; font-weight: bold;">49.4%</td>
         </tr>
         
         <tr data-liga="Trendyol Super Lig" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796662800"><b>07/12/2026 17:00</b></td>
             <td><span class="badge-liga">Trendyol Super Lig</span></td>
             <td>Kasımpaşa vs Göztepe  <small>(v2 · adjusted)</small></td>
-            <td data-value="65.18" style="color: #28a745; font-weight: bold;">65.2%</td>
-            <td data-value="62.2" style="color: #28a745; font-weight: bold;">62.2%</td>
+            <td data-value="65.22" style="color: #28a745; font-weight: bold;">65.2%</td>
+            <td data-value="62.31" style="color: #28a745; font-weight: bold;">62.3%</td>
         </tr>
         
         <tr data-liga="Segunda División" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796664600"><b>07/12/2026 17:30</b></td>
             <td><span class="badge-liga">Segunda División</span></td>
             <td>Córdoba vs UD Las Palmas  <small>(v2 · adjusted)</small></td>
-            <td data-value="59.21" style="color: #212529; font-weight: bold;">59.2%</td>
-            <td data-value="59.37" style="color: #212529; font-weight: bold;">59.4%</td>
+            <td data-value="58.24" style="color: #212529; font-weight: bold;">58.2%</td>
+            <td data-value="58.91" style="color: #212529; font-weight: bold;">58.9%</td>
         </tr>
         
         <tr data-liga="Serie A" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796664600"><b>07/12/2026 17:30</b></td>
             <td><span class="badge-liga">Serie A</span></td>
             <td>Venezia vs Sassuolo  <small>(v2 · adjusted)</small></td>
-            <td data-value="55.47" style="color: #212529; font-weight: bold;">55.5%</td>
-            <td data-value="58.31" style="color: #212529; font-weight: bold;">58.3%</td>
+            <td data-value="55.86" style="color: #212529; font-weight: bold;">55.9%</td>
+            <td data-value="58.27" style="color: #212529; font-weight: bold;">58.3%</td>
         </tr>
         
         <tr data-liga="Liga Portugal 2" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796666400"><b>07/12/2026 18:00</b></td>
             <td><span class="badge-liga">Liga Portugal 2</span></td>
             <td>União de Leiria vs Chaves  <small>(v2 · adjusted)</small></td>
-            <td data-value="47.11" style="color: #212529; font-weight: bold;">47.1%</td>
-            <td data-value="49.34" style="color: #212529; font-weight: bold;">49.3%</td>
+            <td data-value="47.19" style="color: #212529; font-weight: bold;">47.2%</td>
+            <td data-value="49.11" style="color: #212529; font-weight: bold;">49.1%</td>
         </tr>
         
         <tr data-liga="Danish Superliga" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796666400"><b>07/12/2026 18:00</b></td>
             <td><span class="badge-liga">Danish Superliga</span></td>
             <td>Viborg FF vs Sønderjyske Fodbold  <small>(v2 · adjusted)</small></td>
-            <td data-value="69.21" style="color: #28a745; font-weight: bold;">69.2%</td>
-            <td data-value="62.57" style="color: #28a745; font-weight: bold;">62.6%</td>
+            <td data-value="69.46" style="color: #28a745; font-weight: bold;">69.5%</td>
+            <td data-value="62.61" style="color: #28a745; font-weight: bold;">62.6%</td>
         </tr>
         
         <tr data-liga="Superliga" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796666400"><b>07/12/2026 18:00</b></td>
             <td><span class="badge-liga">Superliga</span></td>
             <td>FC Dinamo București vs SC Oțelul Galați  <small>(v2 · adjusted)</small></td>
-            <td data-value="55.47" style="color: #212529; font-weight: bold;">55.5%</td>
-            <td data-value="53.61" style="color: #212529; font-weight: bold;">53.6%</td>
+            <td data-value="55.05" style="color: #212529; font-weight: bold;">55.0%</td>
+            <td data-value="53.63" style="color: #212529; font-weight: bold;">53.6%</td>
         </tr>
         
         <tr data-liga="Ekstraklasa" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796666400"><b>07/12/2026 18:00</b></td>
             <td><span class="badge-liga">Ekstraklasa</span></td>
             <td>Wisła Płock vs Śląsk Wrocław  <small>(v2 · adjusted)</small></td>
-            <td data-value="62.6" style="color: #28a745; font-weight: bold;">62.6%</td>
-            <td data-value="60.52" style="color: #28a745; font-weight: bold;">60.5%</td>
+            <td data-value="61.68" style="color: #28a745; font-weight: bold;">61.7%</td>
+            <td data-value="60.17" style="color: #28a745; font-weight: bold;">60.2%</td>
         </tr>
         
         <tr data-liga="Liga ID 108" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796670000"><b>07/12/2026 19:00</b></td>
             <td><span class="badge-liga">Liga ID 108</span></td>
             <td>Jong FC Utrecht vs Almere City FC  <small>(v2 · adjusted)</small></td>
-            <td data-value="81.66" style="color: #28a745; font-weight: bold;">81.7%</td>
-            <td data-value="68.72" style="color: #28a745; font-weight: bold;">68.7%</td>
+            <td data-value="81.3" style="color: #28a745; font-weight: bold;">81.3%</td>
+            <td data-value="68.81" style="color: #28a745; font-weight: bold;">68.8%</td>
         </tr>
         
         <tr data-liga="Liga ID 108" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796670000"><b>07/12/2026 19:00</b></td>
             <td><span class="badge-liga">Liga ID 108</span></td>
             <td>Jong AZ Alkmaar vs TOP Oss  <small>(v2 · adjusted)</small></td>
-            <td data-value="79.3" style="color: #28a745; font-weight: bold;">79.3%</td>
-            <td data-value="67.47" style="color: #28a745; font-weight: bold;">67.5%</td>
+            <td data-value="79.31" style="color: #28a745; font-weight: bold;">79.3%</td>
+            <td data-value="67.35" style="color: #28a745; font-weight: bold;">67.3%</td>
         </tr>
         
         <tr data-liga="Liga ID 108" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796670000"><b>07/12/2026 19:00</b></td>
             <td><span class="badge-liga">Liga ID 108</span></td>
             <td>FC Dordrecht vs Vitesse  <small>(v2 · adjusted)</small></td>
-            <td data-value="69.48" style="color: #28a745; font-weight: bold;">69.5%</td>
-            <td data-value="63.02" style="color: #28a745; font-weight: bold;">63.0%</td>
+            <td data-value="68.85" style="color: #28a745; font-weight: bold;">68.8%</td>
+            <td data-value="62.81" style="color: #28a745; font-weight: bold;">62.8%</td>
         </tr>
         
         <tr data-liga="Liga ID 108" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796670000"><b>07/12/2026 19:00</b></td>
             <td><span class="badge-liga">Liga ID 108</span></td>
             <td>Jong PSV Eindhoven vs De Graafschap  <small>(v2 · adjusted)</small></td>
-            <td data-value="70.74" style="color: #28a745; font-weight: bold;">70.7%</td>
-            <td data-value="63.29" style="color: #28a745; font-weight: bold;">63.3%</td>
+            <td data-value="69.8" style="color: #28a745; font-weight: bold;">69.8%</td>
+            <td data-value="62.95" style="color: #28a745; font-weight: bold;">63.0%</td>
         </tr>
         
         <tr data-liga="FA Cup" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796671800"><b>07/12/2026 19:30</b></td>
             <td><span class="badge-liga">FA Cup</span></td>
             <td>Guiseley AFC vs Notts County  <small>(v2 · adjusted)</small></td>
-            <td data-value="62.93" style="color: #28a745; font-weight: bold;">62.9%</td>
-            <td data-value="58.56" style="color: #212529; font-weight: bold;">58.6%</td>
+            <td data-value="63.08" style="color: #28a745; font-weight: bold;">63.1%</td>
+            <td data-value="58.52" style="color: #212529; font-weight: bold;">58.5%</td>
         </tr>
         
         <tr data-liga="Liga ID 102" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796672700"><b>07/12/2026 19:45</b></td>
             <td><span class="badge-liga">Liga ID 102</span></td>
             <td>Monopoli vs Giugliano  <small>(v2 · adjusted)</small></td>
-            <td data-value="55.55" style="color: #212529; font-weight: bold;">55.5%</td>
-            <td data-value="53.76" style="color: #212529; font-weight: bold;">53.8%</td>
+            <td data-value="54.0" style="color: #212529; font-weight: bold;">54.0%</td>
+            <td data-value="52.77" style="color: #212529; font-weight: bold;">52.8%</td>
         </tr>
         
         <tr data-liga="Ligue 2" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796672700"><b>07/12/2026 19:45</b></td>
             <td><span class="badge-liga">Ligue 2</span></td>
             <td>Rodez AF vs Stade de Reims  <small>(v2 · adjusted)</small></td>
-            <td data-value="52.6" style="color: #212529; font-weight: bold;">52.6%</td>
-            <td data-value="56.47" style="color: #212529; font-weight: bold;">56.5%</td>
+            <td data-value="52.29" style="color: #212529; font-weight: bold;">52.3%</td>
+            <td data-value="56.1" style="color: #212529; font-weight: bold;">56.1%</td>
         </tr>
         
         <tr data-liga="Serie A" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796672700"><b>07/12/2026 19:45</b></td>
             <td><span class="badge-liga">Serie A</span></td>
             <td>Fiorentina vs Cagliari  <small>(v2 · adjusted)</small></td>
-            <td data-value="60.6" style="color: #28a745; font-weight: bold;">60.6%</td>
-            <td data-value="59.84" style="color: #212529; font-weight: bold;">59.8%</td>
+            <td data-value="60.94" style="color: #28a745; font-weight: bold;">60.9%</td>
+            <td data-value="59.75" style="color: #212529; font-weight: bold;">59.8%</td>
         </tr>
         
         <tr data-liga="Scottish Premiership" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796673600"><b>07/12/2026 20:00</b></td>
             <td><span class="badge-liga">Scottish Premiership</span></td>
             <td>Hibernian vs Rangers  <small>(v2 · adjusted)</small></td>
-            <td data-value="68.66" style="color: #28a745; font-weight: bold;">68.7%</td>
-            <td data-value="60.75" style="color: #28a745; font-weight: bold;">60.8%</td>
+            <td data-value="68.61" style="color: #28a745; font-weight: bold;">68.6%</td>
+            <td data-value="60.74" style="color: #28a745; font-weight: bold;">60.7%</td>
         </tr>
         
         <tr data-liga="La Liga" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796673600"><b>07/12/2026 20:00</b></td>
             <td><span class="badge-liga">La Liga</span></td>
             <td>Sevilla vs Málaga CF  <small>(v2 · adjusted)</small></td>
-            <td data-value="67.4" style="color: #28a745; font-weight: bold;">67.4%</td>
-            <td data-value="62.7" style="color: #28a745; font-weight: bold;">62.7%</td>
+            <td data-value="66.68" style="color: #28a745; font-weight: bold;">66.7%</td>
+            <td data-value="62.42" style="color: #28a745; font-weight: bold;">62.4%</td>
         </tr>
         
         <tr data-liga="Liga Portugal Betclic" data-data="07/12/2026" data-baixa-confianca="0">
             <td data-value="1796674500"><b>07/12/2026 20:15</b></td>
             <td><span class="badge-liga">Liga Portugal Betclic</span></td>
             <td>FC Alverca vs Moreirense  <small>(v2 · adjusted)</small></td>
-            <td data-value="48.05" style="color: #212529; font-weight: bold;">48.0%</td>
-            <td data-value="50.71" style="color: #212529; font-weight: bold;">50.7%</td>
+            <td data-value="47.45" style="color: #212529; font-weight: bold;">47.5%</td>
+            <td data-value="50.02" style="color: #212529; font-weight: bold;">50.0%</td>
         </tr>
         
         <tr data-liga="Liga F" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796727600"><b>08/12/2026 11:00</b></td>
             <td><span class="badge-liga">Liga F</span></td>
             <td>Athletic Club vs Deportivo Alavés  <small>(v2 · adjusted)</small></td>
-            <td data-value="53.06" style="color: #212529; font-weight: bold;">53.1%</td>
-            <td data-value="55.03" style="color: #212529; font-weight: bold;">55.0%</td>
+            <td data-value="53.31" style="color: #212529; font-weight: bold;">53.3%</td>
+            <td data-value="55.58" style="color: #212529; font-weight: bold;">55.6%</td>
         </tr>
         
         <tr data-liga="Liga ID 100" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796729400"><b>08/12/2026 11:30</b></td>
             <td><span class="badge-liga">Liga ID 100</span></td>
             <td>Benevento vs Padova  <small>(v2 · adjusted)</small></td>
-            <td data-value="52.65" style="color: #212529; font-weight: bold;">52.6%</td>
-            <td data-value="55.52" style="color: #212529; font-weight: bold;">55.5%</td>
+            <td data-value="52.08" style="color: #212529; font-weight: bold;">52.1%</td>
+            <td data-value="55.06" style="color: #212529; font-weight: bold;">55.1%</td>
         </tr>
         
         <tr data-liga="Liga F" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796731200"><b>08/12/2026 12:00</b></td>
             <td><span class="badge-liga">Liga F</span></td>
             <td>FC Badalona Women vs Valencia  <small>(v2 · adjusted)</small></td>
-            <td data-value="57.15" style="color: #212529; font-weight: bold;">57.1%</td>
-            <td data-value="58.88" style="color: #212529; font-weight: bold;">58.9%</td>
+            <td data-value="56.76" style="color: #212529; font-weight: bold;">56.8%</td>
+            <td data-value="58.91" style="color: #212529; font-weight: bold;">58.9%</td>
         </tr>
         
         <tr data-liga="Liga ID 100" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796738400"><b>08/12/2026 14:00</b></td>
             <td><span class="badge-liga">Liga ID 100</span></td>
             <td>L.R. Vicenza vs Mantova  <small>(v2 · adjusted)</small></td>
-            <td data-value="51.66" style="color: #212529; font-weight: bold;">51.7%</td>
-            <td data-value="54.69" style="color: #212529; font-weight: bold;">54.7%</td>
+            <td data-value="51.7" style="color: #212529; font-weight: bold;">51.7%</td>
+            <td data-value="54.52" style="color: #212529; font-weight: bold;">54.5%</td>
         </tr>
         
         <tr data-liga="Liga ID 100" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796738400"><b>08/12/2026 14:00</b></td>
             <td><span class="badge-liga">Liga ID 100</span></td>
             <td>Carrarese vs Pisa  <small>(v2 · adjusted)</small></td>
-            <td data-value="47.98" style="color: #212529; font-weight: bold;">48.0%</td>
-            <td data-value="52.61" style="color: #212529; font-weight: bold;">52.6%</td>
+            <td data-value="47.95" style="color: #212529; font-weight: bold;">48.0%</td>
+            <td data-value="52.54" style="color: #212529; font-weight: bold;">52.5%</td>
         </tr>
         
         <tr data-liga="Liga Portugal 2" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796738400"><b>08/12/2026 14:00</b></td>
             <td><span class="badge-liga">Liga Portugal 2</span></td>
             <td>Amarante FC vs AVS - Futebol SAD  <small>(v2 · adjusted)</small></td>
-            <td data-value="49.46" style="color: #212529; font-weight: bold;">49.5%</td>
-            <td data-value="54.2" style="color: #212529; font-weight: bold;">54.2%</td>
+            <td data-value="49.86" style="color: #212529; font-weight: bold;">49.9%</td>
+            <td data-value="54.71" style="color: #212529; font-weight: bold;">54.7%</td>
         </tr>
         
         <tr data-liga="Girabola" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796740200"><b>08/12/2026 14:30</b></td>
             <td><span class="badge-liga">Girabola</span></td>
             <td>CD Lunda Sul vs Primeiro de Agosto  <small>(v2 · adjusted)</small></td>
-            <td data-value="28.47" style="color: #212529; font-weight: bold;">28.5%</td>
-            <td data-value="35.49" style="color: #212529; font-weight: bold;">35.5%</td>
+            <td data-value="28.4" style="color: #212529; font-weight: bold;">28.4%</td>
+            <td data-value="35.53" style="color: #212529; font-weight: bold;">35.5%</td>
         </tr>
         
         <tr data-liga="Nigeria Premier Football League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796742000"><b>08/12/2026 15:00</b></td>
             <td><span class="badge-liga">Nigeria Premier Football League</span></td>
             <td>Rivers United vs Doma United FC  <small>(v2 · adjusted)</small></td>
-            <td data-value="37.26" style="color: #212529; font-weight: bold;">37.3%</td>
-            <td data-value="41.13" style="color: #212529; font-weight: bold;">41.1%</td>
+            <td data-value="37.48" style="color: #212529; font-weight: bold;">37.5%</td>
+            <td data-value="40.99" style="color: #212529; font-weight: bold;">41.0%</td>
         </tr>
         
         <tr data-liga="Liga F" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796742000"><b>08/12/2026 15:00</b></td>
             <td><span class="badge-liga">Liga F</span></td>
             <td>Club Atlético de Madrid vs Costa Adeje Tenerife  <small>(v2 · adjusted)</small></td>
-            <td data-value="67.19" style="color: #28a745; font-weight: bold;">67.2%</td>
-            <td data-value="61.89" style="color: #28a745; font-weight: bold;">61.9%</td>
+            <td data-value="67.02" style="color: #28a745; font-weight: bold;">67.0%</td>
+            <td data-value="61.76" style="color: #28a745; font-weight: bold;">61.8%</td>
         </tr>
         
         <tr data-liga="Liga ID 100" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796746500"><b>08/12/2026 16:15</b></td>
             <td><span class="badge-liga">Liga ID 100</span></td>
             <td>Ascoli vs Juve Stabia  <small>(v2 · adjusted)</small></td>
-            <td data-value="54.15" style="color: #212529; font-weight: bold;">54.1%</td>
-            <td data-value="56.31" style="color: #212529; font-weight: bold;">56.3%</td>
+            <td data-value="54.38" style="color: #212529; font-weight: bold;">54.4%</td>
+            <td data-value="56.45" style="color: #212529; font-weight: bold;">56.5%</td>
         </tr>
         
         <tr data-liga="Liga F" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796749200"><b>08/12/2026 17:00</b></td>
             <td><span class="badge-liga">Liga F</span></td>
             <td>Fútbol Club Barcelona vs RCD Espanyol de Barcelona  <small>(v2 · adjusted)</small></td>
-            <td data-value="69.55" style="color: #28a745; font-weight: bold;">69.5%</td>
-            <td data-value="59.27" style="color: #212529; font-weight: bold;">59.3%</td>
+            <td data-value="69.53" style="color: #28a745; font-weight: bold;">69.5%</td>
+            <td data-value="59.25" style="color: #212529; font-weight: bold;">59.2%</td>
         </tr>
         
         <tr data-liga="Liga ID 108" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796751900"><b>08/12/2026 17:45</b></td>
             <td><span class="badge-liga">Liga ID 108</span></td>
             <td>VVV-Venlo vs RKC Waalwijk  <small>(v2 · adjusted)</small></td>
-            <td data-value="78.04" style="color: #28a745; font-weight: bold;">78.0%</td>
-            <td data-value="66.54" style="color: #28a745; font-weight: bold;">66.5%</td>
+            <td data-value="77.8" style="color: #28a745; font-weight: bold;">77.8%</td>
+            <td data-value="66.68" style="color: #28a745; font-weight: bold;">66.7%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796751900"><b>08/12/2026 17:45</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>Villarreal vs Sabah FK  <small>(v2 · adjusted)</small></td>
-            <td data-value="78.56" style="color: #28a745; font-weight: bold;">78.6%</td>
-            <td data-value="67.26" style="color: #28a745; font-weight: bold;">67.3%</td>
+            <td data-value="78.3" style="color: #28a745; font-weight: bold;">78.3%</td>
+            <td data-value="67.31" style="color: #28a745; font-weight: bold;">67.3%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796751900"><b>08/12/2026 17:45</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>Viking FK vs Feyenoord  <small>(v2 · adjusted)</small></td>
-            <td data-value="86.42" style="color: #28a745; font-weight: bold;">86.4%</td>
-            <td data-value="70.02" style="color: #28a745; font-weight: bold;">70.0%</td>
+            <td data-value="86.65" style="color: #28a745; font-weight: bold;">86.7%</td>
+            <td data-value="70.16" style="color: #28a745; font-weight: bold;">70.2%</td>
         </tr>
         
         <tr data-liga="Liga F" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796752800"><b>08/12/2026 18:00</b></td>
             <td><span class="badge-liga">Liga F</span></td>
             <td>Real Madrid vs Madrid CFF  <small>(v2 · adjusted)</small></td>
-            <td data-value="76.15" style="color: #28a745; font-weight: bold;">76.2%</td>
-            <td data-value="65.29" style="color: #28a745; font-weight: bold;">65.3%</td>
+            <td data-value="76.11" style="color: #28a745; font-weight: bold;">76.1%</td>
+            <td data-value="65.23" style="color: #28a745; font-weight: bold;">65.2%</td>
         </tr>
         
         <tr data-liga="Liga ID 100" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796754600"><b>08/12/2026 18:30</b></td>
             <td><span class="badge-liga">Liga ID 100</span></td>
             <td>Sampdoria vs Modena  <small>(v2 · adjusted)</small></td>
-            <td data-value="53.61" style="color: #212529; font-weight: bold;">53.6%</td>
-            <td data-value="55.34" style="color: #212529; font-weight: bold;">55.3%</td>
+            <td data-value="53.47" style="color: #212529; font-weight: bold;">53.5%</td>
+            <td data-value="54.8" style="color: #212529; font-weight: bold;">54.8%</td>
         </tr>
         
         <tr data-liga="National League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796756400"><b>08/12/2026 19:00</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Boreham Wood vs Sutton United  <small>(v2 · adjusted)</small></td>
-            <td data-value="66.57" style="color: #28a745; font-weight: bold;">66.6%</td>
-            <td data-value="60.35" style="color: #28a745; font-weight: bold;">60.4%</td>
+            <td data-value="66.88" style="color: #28a745; font-weight: bold;">66.9%</td>
+            <td data-value="60.51" style="color: #28a745; font-weight: bold;">60.5%</td>
         </tr>
         
         <tr data-liga="National League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Southend United vs Boston United  <small>(v2 · adjusted)</small></td>
-            <td data-value="72.94" style="color: #28a745; font-weight: bold;">72.9%</td>
-            <td data-value="61.82" style="color: #28a745; font-weight: bold;">61.8%</td>
+            <td data-value="72.87" style="color: #28a745; font-weight: bold;">72.9%</td>
+            <td data-value="61.81" style="color: #28a745; font-weight: bold;">61.8%</td>
         </tr>
         
         <tr data-liga="National League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Solihull Moors vs Worthing FC  <small>(v2 · adjusted)</small></td>
-            <td data-value="71.25" style="color: #28a745; font-weight: bold;">71.2%</td>
-            <td data-value="64.6" style="color: #28a745; font-weight: bold;">64.6%</td>
+            <td data-value="71.33" style="color: #28a745; font-weight: bold;">71.3%</td>
+            <td data-value="64.51" style="color: #28a745; font-weight: bold;">64.5%</td>
         </tr>
         
         <tr data-liga="National League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Kidderminster Harriers vs Carlisle United  <small>(v2 · adjusted)</small></td>
-            <td data-value="57.42" style="color: #212529; font-weight: bold;">57.4%</td>
-            <td data-value="57.74" style="color: #212529; font-weight: bold;">57.7%</td>
+            <td data-value="57.54" style="color: #212529; font-weight: bold;">57.5%</td>
+            <td data-value="57.68" style="color: #212529; font-weight: bold;">57.7%</td>
         </tr>
         
         <tr data-liga="National League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Hartlepool United vs Forest Green Rovers  <small>(v2 · adjusted)</small></td>
-            <td data-value="68.96" style="color: #28a745; font-weight: bold;">69.0%</td>
-            <td data-value="63.79" style="color: #28a745; font-weight: bold;">63.8%</td>
+            <td data-value="69.25" style="color: #28a745; font-weight: bold;">69.2%</td>
+            <td data-value="63.81" style="color: #28a745; font-weight: bold;">63.8%</td>
         </tr>
         
         <tr data-liga="National League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Harrogate Town vs Woking  <small>(v2 · adjusted)</small></td>
-            <td data-value="75.16" style="color: #28a745; font-weight: bold;">75.2%</td>
-            <td data-value="65.25" style="color: #28a745; font-weight: bold;">65.2%</td>
+            <td data-value="75.56" style="color: #28a745; font-weight: bold;">75.6%</td>
+            <td data-value="65.34" style="color: #28a745; font-weight: bold;">65.3%</td>
         </tr>
         
         <tr data-liga="National League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Eastleigh vs Hornchurch  <small>(v2 · adjusted)</small></td>
-            <td data-value="66.47" style="color: #28a745; font-weight: bold;">66.5%</td>
-            <td data-value="62.8" style="color: #28a745; font-weight: bold;">62.8%</td>
+            <td data-value="66.79" style="color: #28a745; font-weight: bold;">66.8%</td>
+            <td data-value="62.89" style="color: #28a745; font-weight: bold;">62.9%</td>
         </tr>
         
         <tr data-liga="National League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Aldershot Town vs Altrincham FC  <small>(v2 · adjusted)</small></td>
-            <td data-value="65.99" style="color: #28a745; font-weight: bold;">66.0%</td>
-            <td data-value="62.63" style="color: #28a745; font-weight: bold;">62.6%</td>
+            <td data-value="66.15" style="color: #28a745; font-weight: bold;">66.2%</td>
+            <td data-value="62.62" style="color: #28a745; font-weight: bold;">62.6%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>Wrexham vs Charlton Athletic  <small>(v2 · adjusted)</small></td>
-            <td data-value="50.44" style="color: #212529; font-weight: bold;">50.4%</td>
-            <td data-value="52.77" style="color: #212529; font-weight: bold;">52.8%</td>
+            <td data-value="50.65" style="color: #212529; font-weight: bold;">50.6%</td>
+            <td data-value="52.78" style="color: #212529; font-weight: bold;">52.8%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>West Bromwich Albion vs Cardiff City  <small>(v2 · adjusted)</small></td>
-            <td data-value="68.36" style="color: #28a745; font-weight: bold;">68.4%</td>
-            <td data-value="60.38" style="color: #28a745; font-weight: bold;">60.4%</td>
+            <td data-value="68.44" style="color: #28a745; font-weight: bold;">68.4%</td>
+            <td data-value="60.59" style="color: #28a745; font-weight: bold;">60.6%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>Swansea City vs Bolton Wanderers  <small>(v2 · adjusted)</small></td>
-            <td data-value="62.83" style="color: #28a745; font-weight: bold;">62.8%</td>
-            <td data-value="61.01" style="color: #28a745; font-weight: bold;">61.0%</td>
+            <td data-value="62.78" style="color: #28a745; font-weight: bold;">62.8%</td>
+            <td data-value="61.09" style="color: #28a745; font-weight: bold;">61.1%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>Queens Park Rangers vs Wolverhampton  <small>(v2 · adjusted)</small></td>
-            <td data-value="55.05" style="color: #212529; font-weight: bold;">55.0%</td>
-            <td data-value="58.02" style="color: #212529; font-weight: bold;">58.0%</td>
+            <td data-value="54.83" style="color: #212529; font-weight: bold;">54.8%</td>
+            <td data-value="57.8" style="color: #212529; font-weight: bold;">57.8%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>Millwall vs Sheffield United  <small>(v2 · adjusted)</small></td>
-            <td data-value="54.34" style="color: #212529; font-weight: bold;">54.3%</td>
-            <td data-value="54.43" style="color: #212529; font-weight: bold;">54.4%</td>
+            <td data-value="54.09" style="color: #212529; font-weight: bold;">54.1%</td>
+            <td data-value="54.05" style="color: #212529; font-weight: bold;">54.0%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796759100"><b>08/12/2026 19:45</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>Blackburn Rovers vs Norwich City  <small>(v2 · adjusted)</small></td>
-            <td data-value="57.81" style="color: #212529; font-weight: bold;">57.8%</td>
-            <td data-value="59.15" style="color: #212529; font-weight: bold;">59.1%</td>
+            <td data-value="57.72" style="color: #212529; font-weight: bold;">57.7%</td>
+            <td data-value="59.08" style="color: #212529; font-weight: bold;">59.1%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796760000"><b>08/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>SSC Napoli vs Club Brugge KV  <small>(v2 · adjusted)</small></td>
-            <td data-value="83.59" style="color: #28a745; font-weight: bold;">83.6%</td>
-            <td data-value="68.62" style="color: #28a745; font-weight: bold;">68.6%</td>
+            <td data-value="83.62" style="color: #28a745; font-weight: bold;">83.6%</td>
+            <td data-value="68.46" style="color: #28a745; font-weight: bold;">68.5%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796760000"><b>08/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>AEK Athens vs Galatasaray  <small>(v2 · adjusted)</small></td>
-            <td data-value="79.57" style="color: #28a745; font-weight: bold;">79.6%</td>
-            <td data-value="67.73" style="color: #28a745; font-weight: bold;">67.7%</td>
+            <td data-value="79.59" style="color: #28a745; font-weight: bold;">79.6%</td>
+            <td data-value="67.56" style="color: #28a745; font-weight: bold;">67.6%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796760000"><b>08/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>AS Roma vs Sporting CP  <small>(v2 · adjusted)</small></td>
-            <td data-value="80.62" style="color: #28a745; font-weight: bold;">80.6%</td>
-            <td data-value="67.54" style="color: #28a745; font-weight: bold;">67.5%</td>
+            <td data-value="80.67" style="color: #28a745; font-weight: bold;">80.7%</td>
+            <td data-value="67.7" style="color: #28a745; font-weight: bold;">67.7%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796760000"><b>08/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>FC Bayern München vs SK Slavia Praha  <small>(v2 · adjusted)</small></td>
-            <td data-value="74.21" style="color: #28a745; font-weight: bold;">74.2%</td>
-            <td data-value="65.44" style="color: #28a745; font-weight: bold;">65.4%</td>
+            <td data-value="74.43" style="color: #28a745; font-weight: bold;">74.4%</td>
+            <td data-value="65.55" style="color: #28a745; font-weight: bold;">65.5%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796760000"><b>08/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>Manchester United vs RB Leipzig  <small>(v2 · adjusted)</small></td>
-            <td data-value="87.46" style="color: #28a745; font-weight: bold;">87.5%</td>
-            <td data-value="68.39" style="color: #28a745; font-weight: bold;">68.4%</td>
+            <td data-value="87.43" style="color: #28a745; font-weight: bold;">87.4%</td>
+            <td data-value="68.38" style="color: #28a745; font-weight: bold;">68.4%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796760000"><b>08/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>Aston Villa vs Paris Saint-Germain  <small>(v2 · adjusted)</small></td>
-            <td data-value="82.17" style="color: #28a745; font-weight: bold;">82.2%</td>
+            <td data-value="82.19" style="color: #28a745; font-weight: bold;">82.2%</td>
             <td data-value="66.12" style="color: #28a745; font-weight: bold;">66.1%</td>
         </tr>
         
@@ -641,31 +593,31 @@
             <td data-value="1796760000"><b>08/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>FC Barcelona vs Manchester City  <small>(v2 · adjusted)</small></td>
-            <td data-value="84.84" style="color: #28a745; font-weight: bold;">84.8%</td>
-            <td data-value="68.84" style="color: #28a745; font-weight: bold;">68.8%</td>
+            <td data-value="85.04" style="color: #28a745; font-weight: bold;">85.0%</td>
+            <td data-value="69.11" style="color: #28a745; font-weight: bold;">69.1%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796760000"><b>08/12/2026 20:00</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>West Ham United vs Middlesbrough  <small>(v2 · adjusted)</small></td>
-            <td data-value="56.38" style="color: #212529; font-weight: bold;">56.4%</td>
-            <td data-value="58.56" style="color: #212529; font-weight: bold;">58.6%</td>
+            <td data-value="56.14" style="color: #212529; font-weight: bold;">56.1%</td>
+            <td data-value="58.39" style="color: #212529; font-weight: bold;">58.4%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="08/12/2026" data-baixa-confianca="0">
             <td data-value="1796760000"><b>08/12/2026 20:00</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>Birmingham City vs Watford  <small>(v2 · adjusted)</small></td>
-            <td data-value="56.6" style="color: #212529; font-weight: bold;">56.6%</td>
-            <td data-value="48.0" style="color: #212529; font-weight: bold;">48.0%</td>
+            <td data-value="56.44" style="color: #212529; font-weight: bold;">56.4%</td>
+            <td data-value="48.39" style="color: #212529; font-weight: bold;">48.4%</td>
         </tr>
         
         <tr data-liga="Copa Colombia" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796776200"><b>09/12/2026 00:30</b></td>
             <td><span class="badge-liga">Copa Colombia</span></td>
             <td>Real Cartagena vs Envigado FC  <small>(v2 · adjusted)</small></td>
-            <td data-value="51.44" style="color: #212529; font-weight: bold;">51.4%</td>
+            <td data-value="51.3" style="color: #212529; font-weight: bold;">51.3%</td>
             <td data-value="55.25" style="color: #212529; font-weight: bold;">55.2%</td>
         </tr>
         
@@ -673,128 +625,136 @@
             <td data-value="1796778900"><b>09/12/2026 01:15</b></td>
             <td><span class="badge-liga">Categoría Primera A</span></td>
             <td>Millonarios vs Deportivo Cali  <small>(v2 · adjusted)</small></td>
-            <td data-value="37.12" style="color: #212529; font-weight: bold;">37.1%</td>
-            <td data-value="42.09" style="color: #212529; font-weight: bold;">42.1%</td>
+            <td data-value="37.23" style="color: #212529; font-weight: bold;">37.2%</td>
+            <td data-value="42.42" style="color: #212529; font-weight: bold;">42.4%</td>
         </tr>
         
         <tr data-liga="Categoría Primera A" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796778900"><b>09/12/2026 01:15</b></td>
             <td><span class="badge-liga">Categoría Primera A</span></td>
             <td>América de Cali vs Atlético Bucaramanga  <small>(v2 · adjusted)</small></td>
-            <td data-value="39.78" style="color: #212529; font-weight: bold;">39.8%</td>
-            <td data-value="45.79" style="color: #212529; font-weight: bold;">45.8%</td>
+            <td data-value="40.44" style="color: #212529; font-weight: bold;">40.4%</td>
+            <td data-value="46.4" style="color: #212529; font-weight: bold;">46.4%</td>
         </tr>
         
         <tr data-liga="Emperor Cup" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796806800"><b>09/12/2026 09:00</b></td>
             <td><span class="badge-liga">Emperor Cup</span></td>
             <td>Gamba Osaka vs Urawa Red Diamonds  <small>(v2 · adjusted)</small></td>
-            <td data-value="67.38" style="color: #28a745; font-weight: bold;">67.4%</td>
-            <td data-value="62.45" style="color: #28a745; font-weight: bold;">62.5%</td>
+            <td data-value="67.41" style="color: #28a745; font-weight: bold;">67.4%</td>
+            <td data-value="62.54" style="color: #28a745; font-weight: bold;">62.5%</td>
         </tr>
         
         <tr data-liga="Emperor Cup" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796808600"><b>09/12/2026 09:30</b></td>
             <td><span class="badge-liga">Emperor Cup</span></td>
             <td>Machida Zelvia vs Tokyo Verdy  <small>(v2 · adjusted)</small></td>
-            <td data-value="59.88" style="color: #212529; font-weight: bold;">59.9%</td>
-            <td data-value="54.73" style="color: #212529; font-weight: bold;">54.7%</td>
+            <td data-value="59.84" style="color: #212529; font-weight: bold;">59.8%</td>
+            <td data-value="54.93" style="color: #212529; font-weight: bold;">54.9%</td>
         </tr>
         
         <tr data-liga="K League 1" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796810400"><b>09/12/2026 10:00</b></td>
             <td><span class="badge-liga">K League 1</span></td>
             <td>Seoul E-Land FC vs Gwangju FC  <small>(v2 · adjusted)</small></td>
-            <td data-value="64.61" style="color: #28a745; font-weight: bold;">64.6%</td>
-            <td data-value="61.53" style="color: #28a745; font-weight: bold;">61.5%</td>
+            <td data-value="64.45" style="color: #28a745; font-weight: bold;">64.5%</td>
+            <td data-value="61.56" style="color: #28a745; font-weight: bold;">61.6%</td>
         </tr>
         
         <tr data-liga="Emperor Cup" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796810400"><b>09/12/2026 10:00</b></td>
             <td><span class="badge-liga">Emperor Cup</span></td>
             <td>Kashiwa Reysol vs Fagiano Okayama  <small>(v2 · adjusted)</small></td>
-            <td data-value="69.97" style="color: #28a745; font-weight: bold;">70.0%</td>
-            <td data-value="61.41" style="color: #28a745; font-weight: bold;">61.4%</td>
+            <td data-value="70.06" style="color: #28a745; font-weight: bold;">70.1%</td>
+            <td data-value="61.36" style="color: #28a745; font-weight: bold;">61.4%</td>
         </tr>
         
         <tr data-liga="Emperor Cup" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796810400"><b>09/12/2026 10:00</b></td>
             <td><span class="badge-liga">Emperor Cup</span></td>
             <td>Yokohama FC vs FC Tokyo  <small>(v2 · adjusted)</small></td>
-            <td data-value="65.57" style="color: #28a745; font-weight: bold;">65.6%</td>
-            <td data-value="56.18" style="color: #212529; font-weight: bold;">56.2%</td>
+            <td data-value="65.75" style="color: #28a745; font-weight: bold;">65.8%</td>
+            <td data-value="56.41" style="color: #212529; font-weight: bold;">56.4%</td>
         </tr>
         
         <tr data-liga="Emperor Cup" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796810400"><b>09/12/2026 10:00</b></td>
             <td><span class="badge-liga">Emperor Cup</span></td>
             <td>Kyoto Sanga FC vs Sanfrecce Hiroshima  <small>(v2 · adjusted)</small></td>
-            <td data-value="68.99" style="color: #28a745; font-weight: bold;">69.0%</td>
-            <td data-value="63.79" style="color: #28a745; font-weight: bold;">63.8%</td>
+            <td data-value="68.53" style="color: #28a745; font-weight: bold;">68.5%</td>
+            <td data-value="63.64" style="color: #28a745; font-weight: bold;">63.6%</td>
         </tr>
         
         <tr data-liga="Emperor Cup" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796810400"><b>09/12/2026 10:00</b></td>
             <td><span class="badge-liga">Emperor Cup</span></td>
             <td>Kashima Antlers vs Cerezo Osaka  <small>(v2 · adjusted)</small></td>
-            <td data-value="76.76" style="color: #28a745; font-weight: bold;">76.8%</td>
-            <td data-value="64.72" style="color: #28a745; font-weight: bold;">64.7%</td>
+            <td data-value="76.73" style="color: #28a745; font-weight: bold;">76.7%</td>
+            <td data-value="64.62" style="color: #28a745; font-weight: bold;">64.6%</td>
         </tr>
         
         <tr data-liga="Emperor Cup" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796810400"><b>09/12/2026 10:00</b></td>
             <td><span class="badge-liga">Emperor Cup</span></td>
             <td>Kawasaki Frontale vs Yokohama F. Marinos  <small>(v2 · adjusted)</small></td>
-            <td data-value="68.79" style="color: #28a745; font-weight: bold;">68.8%</td>
-            <td data-value="63.72" style="color: #28a745; font-weight: bold;">63.7%</td>
+            <td data-value="68.81" style="color: #28a745; font-weight: bold;">68.8%</td>
+            <td data-value="63.69" style="color: #28a745; font-weight: bold;">63.7%</td>
         </tr>
         
         <tr data-liga="Emperor Cup" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796810400"><b>09/12/2026 10:00</b></td>
             <td><span class="badge-liga">Emperor Cup</span></td>
             <td>Vissel Kobe vs Shimizu S-Pulse  <small>(v2 · adjusted)</small></td>
-            <td data-value="66.27" style="color: #28a745; font-weight: bold;">66.3%</td>
-            <td data-value="58.97" style="color: #212529; font-weight: bold;">59.0%</td>
+            <td data-value="66.02" style="color: #28a745; font-weight: bold;">66.0%</td>
+            <td data-value="59.31" style="color: #212529; font-weight: bold;">59.3%</td>
         </tr>
         
         <tr data-liga="Puchar Polski" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796814000"><b>09/12/2026 11:00</b></td>
             <td><span class="badge-liga">Puchar Polski</span></td>
             <td>Siarka Tarnobrzeg vs Stal Rzeszów  <small>(v2 · adjusted)</small></td>
-            <td data-value="68.49" style="color: #28a745; font-weight: bold;">68.5%</td>
-            <td data-value="62.78" style="color: #28a745; font-weight: bold;">62.8%</td>
+            <td data-value="68.43" style="color: #28a745; font-weight: bold;">68.4%</td>
+            <td data-value="62.6" style="color: #28a745; font-weight: bold;">62.6%</td>
         </tr>
         
         <tr data-liga="Tunisian Ligue Professionnelle 1" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796821200"><b>09/12/2026 13:00</b></td>
             <td><span class="badge-liga">Tunisian Ligue Professionnelle 1</span></td>
             <td>Espérance Sportive De Tunis vs ES Hammam-Sousse  <small>(v2 · adjusted)</small></td>
-            <td data-value="26.95" style="color: #212529; font-weight: bold;">26.9%</td>
-            <td data-value="28.96" style="color: #212529; font-weight: bold;">29.0%</td>
+            <td data-value="26.65" style="color: #212529; font-weight: bold;">26.6%</td>
+            <td data-value="28.98" style="color: #212529; font-weight: bold;">29.0%</td>
         </tr>
         
         <tr data-liga="Tunisian Ligue Professionnelle 1" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796821200"><b>09/12/2026 13:00</b></td>
             <td><span class="badge-liga">Tunisian Ligue Professionnelle 1</span></td>
             <td>Etoile Sportive Du Sahel vs Club Africain  <small>(v2 · adjusted)</small></td>
-            <td data-value="26.48" style="color: #212529; font-weight: bold;">26.5%</td>
-            <td data-value="33.66" style="color: #212529; font-weight: bold;">33.7%</td>
+            <td data-value="26.45" style="color: #212529; font-weight: bold;">26.4%</td>
+            <td data-value="33.57" style="color: #212529; font-weight: bold;">33.6%</td>
         </tr>
         
         <tr data-liga="Puchar Polski" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796824800"><b>09/12/2026 14:00</b></td>
             <td><span class="badge-liga">Puchar Polski</span></td>
             <td>MKS Avia Świdnik vs Górnik Zabrze  <small>(v2 · adjusted)</small></td>
-            <td data-value="65.27" style="color: #28a745; font-weight: bold;">65.3%</td>
-            <td data-value="62.11" style="color: #28a745; font-weight: bold;">62.1%</td>
+            <td data-value="65.46" style="color: #28a745; font-weight: bold;">65.5%</td>
+            <td data-value="62.13" style="color: #28a745; font-weight: bold;">62.1%</td>
         </tr>
         
         <tr data-liga="Girabola" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796824800"><b>09/12/2026 14:00</b></td>
             <td><span class="badge-liga">Girabola</span></td>
             <td>FC Bravos do Maquis vs Wiliete SC  <small>(v2 · adjusted)</small></td>
-            <td data-value="28.76" style="color: #212529; font-weight: bold;">28.8%</td>
-            <td data-value="36.05" style="color: #212529; font-weight: bold;">36.0%</td>
+            <td data-value="28.47" style="color: #212529; font-weight: bold;">28.5%</td>
+            <td data-value="35.66" style="color: #212529; font-weight: bold;">35.7%</td>
+        </tr>
+        
+        <tr data-liga="Nigeria Premier Football League" data-data="09/12/2026" data-baixa-confianca="0">
+            <td data-value="1796828400"><b>09/12/2026 15:00</b></td>
+            <td><span class="badge-liga">Nigeria Premier Football League</span></td>
+            <td>Sporting Lagos FC vs Enugu Rangers International  <small>(v2 · adjusted)</small></td>
+            <td data-value="38.11" style="color: #212529; font-weight: bold;">38.1%</td>
+            <td data-value="44.2" style="color: #212529; font-weight: bold;">44.2%</td>
         </tr>
         
         <tr data-liga="Nigeria Premier Football League" data-data="09/12/2026" data-baixa-confianca="0">
@@ -802,255 +762,247 @@
             <td><span class="badge-liga">Nigeria Premier Football League</span></td>
             <td>Sporting Lagos FC vs Enugu Rangers International  <small>(v2 · adjusted)</small></td>
             <td data-value="38.15" style="color: #212529; font-weight: bold;">38.1%</td>
-            <td data-value="44.43" style="color: #212529; font-weight: bold;">44.4%</td>
-        </tr>
-        
-        <tr data-liga="Nigeria Premier Football League" data-data="09/12/2026" data-baixa-confianca="0">
-            <td data-value="1796828400"><b>09/12/2026 15:00</b></td>
-            <td><span class="badge-liga">Nigeria Premier Football League</span></td>
-            <td>Sporting Lagos FC vs Enugu Rangers International  <small>(v2 · adjusted)</small></td>
-            <td data-value="37.77" style="color: #212529; font-weight: bold;">37.8%</td>
-            <td data-value="44.02" style="color: #212529; font-weight: bold;">44.0%</td>
+            <td data-value="44.19" style="color: #212529; font-weight: bold;">44.2%</td>
         </tr>
         
         <tr data-liga="Liga F" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796835600"><b>09/12/2026 17:00</b></td>
             <td><span class="badge-liga">Liga F</span></td>
             <td>Real Club Deportivo de A Coruña vs Real Sociedad  <small>(v2 · adjusted)</small></td>
-            <td data-value="59.81" style="color: #212529; font-weight: bold;">59.8%</td>
-            <td data-value="60.04" style="color: #28a745; font-weight: bold;">60.0%</td>
+            <td data-value="59.59" style="color: #212529; font-weight: bold;">59.6%</td>
+            <td data-value="60.0" style="color: #28a745; font-weight: bold;">60.0%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796838300"><b>09/12/2026 17:45</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>ŠK Slovan Bratislava vs Shakhtar Donetsk  <small>(v2 · adjusted)</small></td>
-            <td data-value="67.74" style="color: #28a745; font-weight: bold;">67.7%</td>
-            <td data-value="62.44" style="color: #28a745; font-weight: bold;">62.4%</td>
+            <td data-value="68.05" style="color: #28a745; font-weight: bold;">68.0%</td>
+            <td data-value="62.63" style="color: #28a745; font-weight: bold;">62.6%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796838300"><b>09/12/2026 17:45</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>Real Betis vs Como  <small>(v2 · adjusted)</small></td>
-            <td data-value="65.77" style="color: #28a745; font-weight: bold;">65.8%</td>
-            <td data-value="62.16" style="color: #28a745; font-weight: bold;">62.2%</td>
+            <td data-value="65.82" style="color: #28a745; font-weight: bold;">65.8%</td>
+            <td data-value="62.07" style="color: #28a745; font-weight: bold;">62.1%</td>
         </tr>
         
         <tr data-liga="Liga ID 100" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796839200"><b>09/12/2026 18:00</b></td>
             <td><span class="badge-liga">Liga ID 100</span></td>
             <td>Hellas Verona vs US Avellino 1912  <small>(v2 · adjusted)</small></td>
-            <td data-value="53.15" style="color: #212529; font-weight: bold;">53.1%</td>
-            <td data-value="56.96" style="color: #212529; font-weight: bold;">57.0%</td>
+            <td data-value="52.81" style="color: #212529; font-weight: bold;">52.8%</td>
+            <td data-value="56.75" style="color: #212529; font-weight: bold;">56.8%</td>
         </tr>
         
         <tr data-liga="Liga F" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796839200"><b>09/12/2026 18:00</b></td>
             <td><span class="badge-liga">Liga F</span></td>
             <td>SD Eibar vs Logroño United  <small>(v2 · adjusted)</small></td>
-            <td data-value="56.37" style="color: #212529; font-weight: bold;">56.4%</td>
-            <td data-value="58.7" style="color: #212529; font-weight: bold;">58.7%</td>
+            <td data-value="56.92" style="color: #212529; font-weight: bold;">56.9%</td>
+            <td data-value="59.01" style="color: #212529; font-weight: bold;">59.0%</td>
         </tr>
         
         <tr data-liga="Liga ID 100" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796842800"><b>09/12/2026 19:00</b></td>
             <td><span class="badge-liga">Liga ID 100</span></td>
             <td>Palermo vs Cremonese  <small>(v2 · adjusted)</small></td>
-            <td data-value="55.05" style="color: #212529; font-weight: bold;">55.0%</td>
-            <td data-value="57.84" style="color: #212529; font-weight: bold;">57.8%</td>
+            <td data-value="54.95" style="color: #212529; font-weight: bold;">55.0%</td>
+            <td data-value="58.06" style="color: #212529; font-weight: bold;">58.1%</td>
         </tr>
         
         <tr data-liga="Liga ID 100" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796842800"><b>09/12/2026 19:00</b></td>
             <td><span class="badge-liga">Liga ID 100</span></td>
             <td>Empoli vs Südtirol  <small>(v2 · adjusted)</small></td>
-            <td data-value="52.84" style="color: #212529; font-weight: bold;">52.8%</td>
-            <td data-value="56.8" style="color: #212529; font-weight: bold;">56.8%</td>
+            <td data-value="53.01" style="color: #212529; font-weight: bold;">53.0%</td>
+            <td data-value="56.83" style="color: #212529; font-weight: bold;">56.8%</td>
         </tr>
         
         <tr data-liga="Liga ID 100" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796842800"><b>09/12/2026 19:00</b></td>
             <td><span class="badge-liga">Liga ID 100</span></td>
             <td>Catanzaro vs Virtus Entella  <small>(v2 · adjusted)</small></td>
-            <td data-value="49.33" style="color: #212529; font-weight: bold;">49.3%</td>
-            <td data-value="53.29" style="color: #212529; font-weight: bold;">53.3%</td>
+            <td data-value="48.88" style="color: #212529; font-weight: bold;">48.9%</td>
+            <td data-value="52.89" style="color: #212529; font-weight: bold;">52.9%</td>
         </tr>
         
         <tr data-liga="Liga ID 100" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796842800"><b>09/12/2026 19:00</b></td>
             <td><span class="badge-liga">Liga ID 100</span></td>
             <td>Arezzo vs Cesena  <small>(v2 · adjusted)</small></td>
-            <td data-value="41.99" style="color: #212529; font-weight: bold;">42.0%</td>
-            <td data-value="46.04" style="color: #212529; font-weight: bold;">46.0%</td>
+            <td data-value="41.82" style="color: #212529; font-weight: bold;">41.8%</td>
+            <td data-value="45.89" style="color: #212529; font-weight: bold;">45.9%</td>
         </tr>
         
         <tr data-liga="Liga F" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796842800"><b>09/12/2026 19:00</b></td>
             <td><span class="badge-liga">Liga F</span></td>
             <td>Sevilla FC vs Granada Club de Fútbol  <small>(v2 · adjusted)</small></td>
-            <td data-value="52.74" style="color: #212529; font-weight: bold;">52.7%</td>
-            <td data-value="56.61" style="color: #212529; font-weight: bold;">56.6%</td>
+            <td data-value="53.04" style="color: #212529; font-weight: bold;">53.0%</td>
+            <td data-value="56.92" style="color: #212529; font-weight: bold;">56.9%</td>
         </tr>
         
         <tr data-liga="National League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796845500"><b>09/12/2026 19:45</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Yeovil Town vs Wealdstone  <small>(v2 · adjusted)</small></td>
-            <td data-value="78.34" style="color: #28a745; font-weight: bold;">78.3%</td>
-            <td data-value="66.46" style="color: #28a745; font-weight: bold;">66.5%</td>
+            <td data-value="78.46" style="color: #28a745; font-weight: bold;">78.5%</td>
+            <td data-value="66.59" style="color: #28a745; font-weight: bold;">66.6%</td>
         </tr>
         
         <tr data-liga="National League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796845500"><b>09/12/2026 19:45</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Gateshead vs FC Halifax Town  <small>(v2 · adjusted)</small></td>
-            <td data-value="71.45" style="color: #28a745; font-weight: bold;">71.5%</td>
-            <td data-value="60.76" style="color: #28a745; font-weight: bold;">60.8%</td>
+            <td data-value="71.29" style="color: #28a745; font-weight: bold;">71.3%</td>
+            <td data-value="60.94" style="color: #28a745; font-weight: bold;">60.9%</td>
         </tr>
         
         <tr data-liga="National League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796845500"><b>09/12/2026 19:45</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Barrow AFC vs Tamworth  <small>(v2 · adjusted)</small></td>
-            <td data-value="60.6" style="color: #28a745; font-weight: bold;">60.6%</td>
-            <td data-value="58.83" style="color: #212529; font-weight: bold;">58.8%</td>
+            <td data-value="60.74" style="color: #28a745; font-weight: bold;">60.7%</td>
+            <td data-value="58.89" style="color: #212529; font-weight: bold;">58.9%</td>
         </tr>
         
         <tr data-liga="National League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796845500"><b>09/12/2026 19:45</b></td>
             <td><span class="badge-liga">National League</span></td>
             <td>Scunthorpe United vs AFC Fylde  <small>(v2 · adjusted)</small></td>
-            <td data-value="73.75" style="color: #28a745; font-weight: bold;">73.8%</td>
-            <td data-value="64.23" style="color: #28a745; font-weight: bold;">64.2%</td>
+            <td data-value="73.88" style="color: #28a745; font-weight: bold;">73.9%</td>
+            <td data-value="64.54" style="color: #28a745; font-weight: bold;">64.5%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796845500"><b>09/12/2026 19:45</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>Preston North End vs Portsmouth  <small>(v2 · adjusted)</small></td>
-            <td data-value="50.7" style="color: #212529; font-weight: bold;">50.7%</td>
-            <td data-value="53.37" style="color: #212529; font-weight: bold;">53.4%</td>
+            <td data-value="50.63" style="color: #212529; font-weight: bold;">50.6%</td>
+            <td data-value="53.44" style="color: #212529; font-weight: bold;">53.4%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796845500"><b>09/12/2026 19:45</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>Lincoln City vs Stoke City  <small>(v2 · adjusted)</small></td>
-            <td data-value="54.7" style="color: #212529; font-weight: bold;">54.7%</td>
-            <td data-value="52.6" style="color: #212529; font-weight: bold;">52.6%</td>
+            <td data-value="54.76" style="color: #212529; font-weight: bold;">54.8%</td>
+            <td data-value="52.67" style="color: #212529; font-weight: bold;">52.7%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796845500"><b>09/12/2026 19:45</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>Derby County vs Bristol City  <small>(v2 · adjusted)</small></td>
-            <td data-value="47.5" style="color: #212529; font-weight: bold;">47.5%</td>
-            <td data-value="52.13" style="color: #212529; font-weight: bold;">52.1%</td>
+            <td data-value="47.18" style="color: #212529; font-weight: bold;">47.2%</td>
+            <td data-value="51.85" style="color: #212529; font-weight: bold;">51.9%</td>
         </tr>
         
         <tr data-liga="Segunda División" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796846400"><b>09/12/2026 20:00</b></td>
             <td><span class="badge-liga">Segunda División</span></td>
             <td>Granada vs CD Tenerife  <small>(v2 · adjusted)</small></td>
-            <td data-value="55.81" style="color: #212529; font-weight: bold;">55.8%</td>
-            <td data-value="52.85" style="color: #212529; font-weight: bold;">52.9%</td>
+            <td data-value="54.72" style="color: #212529; font-weight: bold;">54.7%</td>
+            <td data-value="51.91" style="color: #212529; font-weight: bold;">51.9%</td>
         </tr>
         
         <tr data-liga="Segunda División" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796846400"><b>09/12/2026 20:00</b></td>
             <td><span class="badge-liga">Segunda División</span></td>
             <td>CD Castellón vs Eibar  <small>(v2 · adjusted)</small></td>
-            <td data-value="48.69" style="color: #212529; font-weight: bold;">48.7%</td>
-            <td data-value="45.77" style="color: #212529; font-weight: bold;">45.8%</td>
+            <td data-value="48.31" style="color: #212529; font-weight: bold;">48.3%</td>
+            <td data-value="45.25" style="color: #212529; font-weight: bold;">45.2%</td>
         </tr>
         
         <tr data-liga="Segunda División" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796846400"><b>09/12/2026 20:00</b></td>
             <td><span class="badge-liga">Segunda División</span></td>
             <td>FC Andorra vs Mallorca  <small>(v2 · adjusted)</small></td>
-            <td data-value="45.91" style="color: #212529; font-weight: bold;">45.9%</td>
-            <td data-value="50.1" style="color: #212529; font-weight: bold;">50.1%</td>
+            <td data-value="45.06" style="color: #212529; font-weight: bold;">45.1%</td>
+            <td data-value="49.57" style="color: #212529; font-weight: bold;">49.6%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796846400"><b>09/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>VfB Stuttgart vs LOSC Lille  <small>(v2 · adjusted)</small></td>
-            <td data-value="67.58" style="color: #28a745; font-weight: bold;">67.6%</td>
-            <td data-value="62.64" style="color: #28a745; font-weight: bold;">62.6%</td>
+            <td data-value="67.64" style="color: #28a745; font-weight: bold;">67.6%</td>
+            <td data-value="62.76" style="color: #28a745; font-weight: bold;">62.8%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796846400"><b>09/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>LASK vs Fenerbahçe  <small>(v2 · adjusted)</small></td>
-            <td data-value="82.2" style="color: #28a745; font-weight: bold;">82.2%</td>
-            <td data-value="69.05" style="color: #28a745; font-weight: bold;">69.0%</td>
+            <td data-value="82.24" style="color: #28a745; font-weight: bold;">82.2%</td>
+            <td data-value="69.03" style="color: #28a745; font-weight: bold;">69.0%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796846400"><b>09/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>RC Lens vs Bodø/Glimt  <small>(v2 · adjusted)</small></td>
-            <td data-value="77.01" style="color: #28a745; font-weight: bold;">77.0%</td>
-            <td data-value="64.34" style="color: #28a745; font-weight: bold;">64.3%</td>
+            <td data-value="77.05" style="color: #28a745; font-weight: bold;">77.0%</td>
+            <td data-value="64.45" style="color: #28a745; font-weight: bold;">64.5%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796846400"><b>09/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>PSV Eindhoven vs Atlético Madrid  <small>(v2 · adjusted)</small></td>
-            <td data-value="70.68" style="color: #28a745; font-weight: bold;">70.7%</td>
-            <td data-value="64.21" style="color: #28a745; font-weight: bold;">64.2%</td>
+            <td data-value="70.73" style="color: #28a745; font-weight: bold;">70.7%</td>
+            <td data-value="64.2" style="color: #28a745; font-weight: bold;">64.2%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796846400"><b>09/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>Borussia Dortmund vs Inter  <small>(v2 · adjusted)</small></td>
-            <td data-value="74.81" style="color: #28a745; font-weight: bold;">74.8%</td>
-            <td data-value="65.09" style="color: #28a745; font-weight: bold;">65.1%</td>
+            <td data-value="75.29" style="color: #28a745; font-weight: bold;">75.3%</td>
+            <td data-value="65.28" style="color: #28a745; font-weight: bold;">65.3%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796846400"><b>09/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>Liverpool FC vs FC Porto  <small>(v2 · adjusted)</small></td>
-            <td data-value="71.66" style="color: #28a745; font-weight: bold;">71.7%</td>
-            <td data-value="64.75" style="color: #28a745; font-weight: bold;">64.8%</td>
+            <td data-value="71.54" style="color: #28a745; font-weight: bold;">71.5%</td>
+            <td data-value="64.55" style="color: #28a745; font-weight: bold;">64.5%</td>
         </tr>
         
         <tr data-liga="Champions League" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796846400"><b>09/12/2026 20:00</b></td>
             <td><span class="badge-liga">Champions League</span></td>
             <td>Arsenal vs Real Madrid  <small>(v2 · adjusted)</small></td>
-            <td data-value="74.5" style="color: #28a745; font-weight: bold;">74.5%</td>
-            <td data-value="64.57" style="color: #28a745; font-weight: bold;">64.6%</td>
+            <td data-value="74.44" style="color: #28a745; font-weight: bold;">74.4%</td>
+            <td data-value="64.56" style="color: #28a745; font-weight: bold;">64.6%</td>
         </tr>
         
         <tr data-liga="Championship" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796846400"><b>09/12/2026 20:00</b></td>
             <td><span class="badge-liga">Championship</span></td>
             <td>Southampton vs Burnley  <small>(v2 · adjusted)</small></td>
-            <td data-value="55.62" style="color: #212529; font-weight: bold;">55.6%</td>
-            <td data-value="55.26" style="color: #212529; font-weight: bold;">55.3%</td>
+            <td data-value="55.55" style="color: #212529; font-weight: bold;">55.5%</td>
+            <td data-value="55.25" style="color: #212529; font-weight: bold;">55.2%</td>
         </tr>
         
         <tr data-liga="International Friendly Games" data-data="09/12/2026" data-baixa-confianca="0">
             <td data-value="1796857200"><b>09/12/2026 23:00</b></td>
             <td><span class="badge-liga">International Friendly Games</span></td>
             <td>Peru vs Panama  <small>(v2 · adjusted)</small></td>
-            <td data-value="55.61" style="color: #212529; font-weight: bold;">55.6%</td>
-            <td data-value="58.38" style="color: #212529; font-weight: bold;">58.4%</td>
+            <td data-value="55.71" style="color: #212529; font-weight: bold;">55.7%</td>
+            <td data-value="58.4" style="color: #212529; font-weight: bold;">58.4%</td>
         </tr>
         
         <tr data-liga="Categoría Primera A" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796862600"><b>10/12/2026 00:30</b></td>
             <td><span class="badge-liga">Categoría Primera A</span></td>
             <td>Independiente Santa Fe vs Independiente Medellín  <small>(v2 · adjusted)</small></td>
-            <td data-value="40.59" style="color: #212529; font-weight: bold;">40.6%</td>
-            <td data-value="45.77" style="color: #212529; font-weight: bold;">45.8%</td>
+            <td data-value="40.38" style="color: #212529; font-weight: bold;">40.4%</td>
+            <td data-value="45.71" style="color: #212529; font-weight: bold;">45.7%</td>
         </tr>
         
         <tr data-liga="Categoría Primera A" data-data="10/12/2026" data-baixa-confianca="0">
@@ -1058,127 +1010,127 @@
             <td><span class="badge-liga">Categoría Primera A</span></td>
             <td>Atlético Nacional vs Once Caldas  <small>(v2 · adjusted)</small></td>
             <td data-value="39.49" style="color: #212529; font-weight: bold;">39.5%</td>
-            <td data-value="45.08" style="color: #212529; font-weight: bold;">45.1%</td>
+            <td data-value="45.13" style="color: #212529; font-weight: bold;">45.1%</td>
         </tr>
         
         <tr data-liga="Liga ID 118" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796868300"><b>10/12/2026 02:05</b></td>
             <td><span class="badge-liga">Liga ID 118</span></td>
             <td>CD Guadalajara vs Monterrey  <small>(v2 · h2h)</small></td>
-            <td data-value="63.95" style="color: #28a745; font-weight: bold;">64.0%</td>
-            <td data-value="61.82" style="color: #28a745; font-weight: bold;">61.8%</td>
+            <td data-value="63.77" style="color: #28a745; font-weight: bold;">63.8%</td>
+            <td data-value="61.43" style="color: #28a745; font-weight: bold;">61.4%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796905800"><b>10/12/2026 12:30</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Abha vs Al-Riyadh  <small>(v2 · adjusted)</small></td>
-            <td data-value="48.84" style="color: #212529; font-weight: bold;">48.8%</td>
-            <td data-value="53.34" style="color: #212529; font-weight: bold;">53.3%</td>
+            <td data-value="48.6" style="color: #212529; font-weight: bold;">48.6%</td>
+            <td data-value="53.26" style="color: #212529; font-weight: bold;">53.3%</td>
         </tr>
         
         <tr data-liga="Tunisian Ligue Professionnelle 1" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796907600"><b>10/12/2026 13:00</b></td>
             <td><span class="badge-liga">Tunisian Ligue Professionnelle 1</span></td>
             <td>Avenir Sportif De La Marsa vs CS Sfaxien  <small>(v2 · adjusted)</small></td>
-            <td data-value="25.42" style="color: #212529; font-weight: bold;">25.4%</td>
-            <td data-value="32.49" style="color: #212529; font-weight: bold;">32.5%</td>
+            <td data-value="25.3" style="color: #212529; font-weight: bold;">25.3%</td>
+            <td data-value="32.48" style="color: #212529; font-weight: bold;">32.5%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796913900"><b>10/12/2026 14:45</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Al Faisaly vs Al-Khaleej  <small>(v2 · adjusted)</small></td>
-            <td data-value="66.73" style="color: #28a745; font-weight: bold;">66.7%</td>
-            <td data-value="62.9" style="color: #28a745; font-weight: bold;">62.9%</td>
+            <td data-value="66.62" style="color: #28a745; font-weight: bold;">66.6%</td>
+            <td data-value="62.89" style="color: #28a745; font-weight: bold;">62.9%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796916600"><b>10/12/2026 15:30</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>FC Kairat Almaty vs Universitatea Craiova  <small>(v2 · adjusted)</small></td>
-            <td data-value="58.42" style="color: #212529; font-weight: bold;">58.4%</td>
-            <td data-value="54.39" style="color: #212529; font-weight: bold;">54.4%</td>
+            <td data-value="58.16" style="color: #212529; font-weight: bold;">58.2%</td>
+            <td data-value="54.41" style="color: #212529; font-weight: bold;">54.4%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796922000"><b>10/12/2026 17:00</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Neom SC vs Al-Ahli  <small>(v2 · adjusted)</small></td>
-            <td data-value="64.97" style="color: #28a745; font-weight: bold;">65.0%</td>
-            <td data-value="62.33" style="color: #28a745; font-weight: bold;">62.3%</td>
+            <td data-value="65.29" style="color: #28a745; font-weight: bold;">65.3%</td>
+            <td data-value="62.44" style="color: #28a745; font-weight: bold;">62.4%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796922000"><b>10/12/2026 17:00</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Al-Qadsiah vs Al-Khaleej  <small>(v2 · adjusted)</small></td>
-            <td data-value="72.21" style="color: #28a745; font-weight: bold;">72.2%</td>
-            <td data-value="60.32" style="color: #28a745; font-weight: bold;">60.3%</td>
+            <td data-value="71.97" style="color: #28a745; font-weight: bold;">72.0%</td>
+            <td data-value="60.16" style="color: #28a745; font-weight: bold;">60.2%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796922000"><b>10/12/2026 17:00</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Al-Nassr vs Al-Hilal  <small>(v2 · adjusted)</small></td>
-            <td data-value="66.59" style="color: #28a745; font-weight: bold;">66.6%</td>
-            <td data-value="62.39" style="color: #28a745; font-weight: bold;">62.4%</td>
+            <td data-value="66.55" style="color: #28a745; font-weight: bold;">66.5%</td>
+            <td data-value="62.29" style="color: #28a745; font-weight: bold;">62.3%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796922000"><b>10/12/2026 17:00</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Al-Kholood vs Al-Hazem  <small>(v2 · adjusted)</small></td>
-            <td data-value="66.21" style="color: #28a745; font-weight: bold;">66.2%</td>
-            <td data-value="62.6" style="color: #28a745; font-weight: bold;">62.6%</td>
+            <td data-value="66.09" style="color: #28a745; font-weight: bold;">66.1%</td>
+            <td data-value="62.38" style="color: #28a745; font-weight: bold;">62.4%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796922000"><b>10/12/2026 17:00</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Al-Ittihad vs Al-Taawoun  <small>(v2 · adjusted)</small></td>
-            <td data-value="63.72" style="color: #28a745; font-weight: bold;">63.7%</td>
-            <td data-value="53.6" style="color: #212529; font-weight: bold;">53.6%</td>
+            <td data-value="63.91" style="color: #28a745; font-weight: bold;">63.9%</td>
+            <td data-value="53.82" style="color: #212529; font-weight: bold;">53.8%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796922000"><b>10/12/2026 17:00</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Al-Ettifaq vs Al-Fayha  <small>(v2 · adjusted)</small></td>
-            <td data-value="61.49" style="color: #28a745; font-weight: bold;">61.5%</td>
-            <td data-value="60.59" style="color: #28a745; font-weight: bold;">60.6%</td>
+            <td data-value="61.46" style="color: #28a745; font-weight: bold;">61.5%</td>
+            <td data-value="60.88" style="color: #28a745; font-weight: bold;">60.9%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796922000"><b>10/12/2026 17:00</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Al Faisaly vs Al-Riyadh  <small>(v2 · adjusted)</small></td>
-            <td data-value="59.03" style="color: #212529; font-weight: bold;">59.0%</td>
-            <td data-value="59.85" style="color: #212529; font-weight: bold;">59.9%</td>
+            <td data-value="58.82" style="color: #212529; font-weight: bold;">58.8%</td>
+            <td data-value="59.65" style="color: #212529; font-weight: bold;">59.6%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796922000"><b>10/12/2026 17:00</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Diriyah vs Al-Shabab  <small>(v2 · adjusted)</small></td>
-            <td data-value="58.69" style="color: #212529; font-weight: bold;">58.7%</td>
-            <td data-value="59.3" style="color: #212529; font-weight: bold;">59.3%</td>
+            <td data-value="58.64" style="color: #212529; font-weight: bold;">58.6%</td>
+            <td data-value="59.24" style="color: #212529; font-weight: bold;">59.2%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796922000"><b>10/12/2026 17:00</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Abha vs Al-Fateh  <small>(v2 · adjusted)</small></td>
-            <td data-value="54.78" style="color: #212529; font-weight: bold;">54.8%</td>
-            <td data-value="58.12" style="color: #212529; font-weight: bold;">58.1%</td>
+            <td data-value="54.74" style="color: #212529; font-weight: bold;">54.7%</td>
+            <td data-value="58.06" style="color: #212529; font-weight: bold;">58.1%</td>
         </tr>
         
         <tr data-liga="Saudi Pro League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796923800"><b>10/12/2026 17:30</b></td>
             <td><span class="badge-liga">Saudi Pro League</span></td>
             <td>Diriyah vs Al-Fayha  <small>(v2 · adjusted)</small></td>
-            <td data-value="59.32" style="color: #212529; font-weight: bold;">59.3%</td>
-            <td data-value="59.95" style="color: #212529; font-weight: bold;">60.0%</td>
+            <td data-value="59.4" style="color: #212529; font-weight: bold;">59.4%</td>
+            <td data-value="60.16" style="color: #28a745; font-weight: bold;">60.2%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
@@ -1186,94 +1138,94 @@
             <td><span class="badge-liga">Conference League</span></td>
             <td>Kuopion Palloseura vs CSKA Sofia  <small>(v2 · adjusted)</small></td>
             <td data-value="57.66" style="color: #212529; font-weight: bold;">57.7%</td>
-            <td data-value="58.39" style="color: #212529; font-weight: bold;">58.4%</td>
+            <td data-value="58.53" style="color: #212529; font-weight: bold;">58.5%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>Trabzonspor vs FK Jablonec  <small>(v2 · adjusted)</small></td>
-            <td data-value="57.09" style="color: #212529; font-weight: bold;">57.1%</td>
-            <td data-value="56.12" style="color: #212529; font-weight: bold;">56.1%</td>
+            <td data-value="57.76" style="color: #212529; font-weight: bold;">57.8%</td>
+            <td data-value="56.38" style="color: #212529; font-weight: bold;">56.4%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>SK Brann vs Sporting Braga  <small>(v2 · adjusted)</small></td>
-            <td data-value="64.11" style="color: #28a745; font-weight: bold;">64.1%</td>
-            <td data-value="61.1" style="color: #28a745; font-weight: bold;">61.1%</td>
+            <td data-value="64.07" style="color: #28a745; font-weight: bold;">64.1%</td>
+            <td data-value="61.12" style="color: #28a745; font-weight: bold;">61.1%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>SC Freiburg vs Panathinaikos FC  <small>(v2 · adjusted)</small></td>
-            <td data-value="65.27" style="color: #28a745; font-weight: bold;">65.3%</td>
-            <td data-value="61.05" style="color: #28a745; font-weight: bold;">61.0%</td>
+            <td data-value="64.78" style="color: #28a745; font-weight: bold;">64.8%</td>
+            <td data-value="60.81" style="color: #28a745; font-weight: bold;">60.8%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>Riga FC vs Atalanta  <small>(v2 · adjusted)</small></td>
-            <td data-value="65.23" style="color: #28a745; font-weight: bold;">65.2%</td>
-            <td data-value="61.8" style="color: #28a745; font-weight: bold;">61.8%</td>
+            <td data-value="65.19" style="color: #28a745; font-weight: bold;">65.2%</td>
+            <td data-value="61.72" style="color: #28a745; font-weight: bold;">61.7%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>Lincoln Red Imps vs FC Midtjylland  <small>(v2 · adjusted)</small></td>
-            <td data-value="54.45" style="color: #212529; font-weight: bold;">54.5%</td>
-            <td data-value="56.63" style="color: #212529; font-weight: bold;">56.6%</td>
+            <td data-value="54.64" style="color: #212529; font-weight: bold;">54.6%</td>
+            <td data-value="56.81" style="color: #212529; font-weight: bold;">56.8%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>Getafe vs Inter Club d&#x27;Escaldes  <small>(v2 · adjusted)</small></td>
-            <td data-value="56.66" style="color: #212529; font-weight: bold;">56.7%</td>
-            <td data-value="58.55" style="color: #212529; font-weight: bold;">58.5%</td>
+            <td data-value="57.25" style="color: #212529; font-weight: bold;">57.2%</td>
+            <td data-value="58.76" style="color: #212529; font-weight: bold;">58.8%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>FC København vs FC Lugano  <small>(v2 · adjusted)</small></td>
-            <td data-value="62.46" style="color: #28a745; font-weight: bold;">62.5%</td>
-            <td data-value="61.19" style="color: #28a745; font-weight: bold;">61.2%</td>
+            <td data-value="62.51" style="color: #28a745; font-weight: bold;">62.5%</td>
+            <td data-value="61.15" style="color: #28a745; font-weight: bold;">61.1%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>FC Iberia 1999 vs FK Crvena zvezda  <small>(v2 · adjusted)</small></td>
-            <td data-value="61.01" style="color: #28a745; font-weight: bold;">61.0%</td>
-            <td data-value="59.31" style="color: #212529; font-weight: bold;">59.3%</td>
+            <td data-value="60.98" style="color: #28a745; font-weight: bold;">61.0%</td>
+            <td data-value="59.12" style="color: #212529; font-weight: bold;">59.1%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Stade Rennais vs GNK Dinamo Zagreb  <small>(v2 · adjusted)</small></td>
-            <td data-value="72.69" style="color: #28a745; font-weight: bold;">72.7%</td>
-            <td data-value="63.81" style="color: #28a745; font-weight: bold;">63.8%</td>
+            <td data-value="72.65" style="color: #28a745; font-weight: bold;">72.7%</td>
+            <td data-value="63.95" style="color: #28a745; font-weight: bold;">64.0%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>RSC Anderlecht vs TSG Hoffenheim  <small>(v2 · adjusted)</small></td>
-            <td data-value="63.85" style="color: #28a745; font-weight: bold;">63.9%</td>
-            <td data-value="60.97" style="color: #28a745; font-weight: bold;">61.0%</td>
+            <td data-value="63.89" style="color: #28a745; font-weight: bold;">63.9%</td>
+            <td data-value="61.01" style="color: #28a745; font-weight: bold;">61.0%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Omonia Nicosia vs Celtic  <small>(v2 · adjusted)</small></td>
-            <td data-value="64.76" style="color: #28a745; font-weight: bold;">64.8%</td>
+            <td data-value="64.48" style="color: #28a745; font-weight: bold;">64.5%</td>
             <td data-value="62.07" style="color: #28a745; font-weight: bold;">62.1%</td>
         </tr>
         
@@ -1281,200 +1233,592 @@
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Olympique de Marseille vs Celta Vigo  <small>(v2 · adjusted)</small></td>
-            <td data-value="59.74" style="color: #212529; font-weight: bold;">59.7%</td>
-            <td data-value="58.64" style="color: #212529; font-weight: bold;">58.6%</td>
+            <td data-value="60.0" style="color: #28a745; font-weight: bold;">60.0%</td>
+            <td data-value="58.82" style="color: #212529; font-weight: bold;">58.8%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>NK Celje vs Olympiacos FC  <small>(v2 · adjusted)</small></td>
-            <td data-value="65.85" style="color: #28a745; font-weight: bold;">65.8%</td>
-            <td data-value="60.96" style="color: #28a745; font-weight: bold;">61.0%</td>
+            <td data-value="66.03" style="color: #28a745; font-weight: bold;">66.0%</td>
+            <td data-value="61.0" style="color: #28a745; font-weight: bold;">61.0%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Jagiellonia Białystok vs Crystal Palace  <small>(v2 · adjusted)</small></td>
-            <td data-value="64.09" style="color: #28a745; font-weight: bold;">64.1%</td>
-            <td data-value="59.72" style="color: #212529; font-weight: bold;">59.7%</td>
+            <td data-value="64.23" style="color: #28a745; font-weight: bold;">64.2%</td>
+            <td data-value="59.61" style="color: #212529; font-weight: bold;">59.6%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Hapoel Be&#x27;er Sheva vs Juventus  <small>(v2 · adjusted)</small></td>
-            <td data-value="63.5" style="color: #28a745; font-weight: bold;">63.5%</td>
-            <td data-value="60.79" style="color: #28a745; font-weight: bold;">60.8%</td>
+            <td data-value="63.25" style="color: #28a745; font-weight: bold;">63.2%</td>
+            <td data-value="60.92" style="color: #28a745; font-weight: bold;">60.9%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>FC Ararat-Armenia vs NEC Nijmegen  <small>(v2 · adjusted)</small></td>
-            <td data-value="71.82" style="color: #28a745; font-weight: bold;">71.8%</td>
-            <td data-value="64.45" style="color: #28a745; font-weight: bold;">64.5%</td>
+            <td data-value="71.49" style="color: #28a745; font-weight: bold;">71.5%</td>
+            <td data-value="64.4" style="color: #28a745; font-weight: bold;">64.4%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796924700"><b>10/12/2026 17:45</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>AZ Alkmaar vs SK Sturm Graz  <small>(v2 · adjusted)</small></td>
-            <td data-value="74.67" style="color: #28a745; font-weight: bold;">74.7%</td>
-            <td data-value="64.44" style="color: #28a745; font-weight: bold;">64.4%</td>
+            <td data-value="74.41" style="color: #28a745; font-weight: bold;">74.4%</td>
+            <td data-value="64.21" style="color: #28a745; font-weight: bold;">64.2%</td>
         </tr>
         
         <tr data-liga="Liga ID 105" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796931900"><b>10/12/2026 19:45</b></td>
             <td><span class="badge-liga">Liga ID 105</span></td>
             <td>US Orléans vs Stade Malherbe Caen  <small>(v2 · adjusted)</small></td>
-            <td data-value="46.73" style="color: #212529; font-weight: bold;">46.7%</td>
-            <td data-value="51.93" style="color: #212529; font-weight: bold;">51.9%</td>
+            <td data-value="46.86" style="color: #212529; font-weight: bold;">46.9%</td>
+            <td data-value="52.04" style="color: #212529; font-weight: bold;">52.0%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>Sint-Truidense VV vs AFC Ajax  <small>(v2 · adjusted)</small></td>
-            <td data-value="67.16" style="color: #28a745; font-weight: bold;">67.2%</td>
-            <td data-value="62.02" style="color: #28a745; font-weight: bold;">62.0%</td>
+            <td data-value="67.51" style="color: #28a745; font-weight: bold;">67.5%</td>
+            <td data-value="62.15" style="color: #28a745; font-weight: bold;">62.1%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>Mjällby AIF vs Pafos FC  <small>(v2 · adjusted)</small></td>
-            <td data-value="51.37" style="color: #212529; font-weight: bold;">51.4%</td>
-            <td data-value="54.11" style="color: #212529; font-weight: bold;">54.1%</td>
+            <td data-value="51.17" style="color: #212529; font-weight: bold;">51.2%</td>
+            <td data-value="54.06" style="color: #212529; font-weight: bold;">54.1%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>KF Egnatia vs FK Kauno Žalgiris  <small>(v2 · adjusted)</small></td>
-            <td data-value="62.9" style="color: #28a745; font-weight: bold;">62.9%</td>
-            <td data-value="58.02" style="color: #212529; font-weight: bold;">58.0%</td>
+            <td data-value="63.23" style="color: #28a745; font-weight: bold;">63.2%</td>
+            <td data-value="58.2" style="color: #212529; font-weight: bold;">58.2%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>Heart of Midlothian vs FK Borac Banja Luka  <small>(v2 · adjusted)</small></td>
-            <td data-value="70.37" style="color: #28a745; font-weight: bold;">70.4%</td>
-            <td data-value="64.52" style="color: #28a745; font-weight: bold;">64.5%</td>
+            <td data-value="70.56" style="color: #28a745; font-weight: bold;">70.6%</td>
+            <td data-value="64.5" style="color: #28a745; font-weight: bold;">64.5%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>HNK Hajduk Split vs FC Nordsjælland  <small>(v2 · adjusted)</small></td>
-            <td data-value="68.38" style="color: #28a745; font-weight: bold;">68.4%</td>
-            <td data-value="63.26" style="color: #28a745; font-weight: bold;">63.3%</td>
+            <td data-value="68.48" style="color: #28a745; font-weight: bold;">68.5%</td>
+            <td data-value="63.21" style="color: #28a745; font-weight: bold;">63.2%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>FC Thun vs KAA Gent  <small>(v2 · adjusted)</small></td>
-            <td data-value="60.42" style="color: #28a745; font-weight: bold;">60.4%</td>
-            <td data-value="59.81" style="color: #212529; font-weight: bold;">59.8%</td>
+            <td data-value="60.57" style="color: #28a745; font-weight: bold;">60.6%</td>
+            <td data-value="59.87" style="color: #212529; font-weight: bold;">59.9%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>Brighton &amp; Hove Albion vs AS Monaco  <small>(v2 · adjusted)</small></td>
-            <td data-value="50.5" style="color: #212529; font-weight: bold;">50.5%</td>
-            <td data-value="54.99" style="color: #212529; font-weight: bold;">55.0%</td>
+            <td data-value="50.59" style="color: #212529; font-weight: bold;">50.6%</td>
+            <td data-value="54.8" style="color: #212529; font-weight: bold;">54.8%</td>
         </tr>
         
         <tr data-liga="Conference League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Conference League</span></td>
             <td>AGF vs FC Twente  <small>(v2 · adjusted)</small></td>
-            <td data-value="56.38" style="color: #212529; font-weight: bold;">56.4%</td>
-            <td data-value="58.83" style="color: #212529; font-weight: bold;">58.8%</td>
+            <td data-value="56.18" style="color: #212529; font-weight: bold;">56.2%</td>
+            <td data-value="58.66" style="color: #212529; font-weight: bold;">58.7%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Red Bull Salzburg vs AC Sparta Praha  <small>(v2 · adjusted)</small></td>
-            <td data-value="64.89" style="color: #28a745; font-weight: bold;">64.9%</td>
-            <td data-value="61.73" style="color: #28a745; font-weight: bold;">61.7%</td>
+            <td data-value="65.13" style="color: #28a745; font-weight: bold;">65.1%</td>
+            <td data-value="61.8" style="color: #28a745; font-weight: bold;">61.8%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Real Sociedad vs Torreense  <small>(v2 · adjusted)</small></td>
-            <td data-value="67.21" style="color: #28a745; font-weight: bold;">67.2%</td>
-            <td data-value="62.36" style="color: #28a745; font-weight: bold;">62.4%</td>
+            <td data-value="67.54" style="color: #28a745; font-weight: bold;">67.5%</td>
+            <td data-value="62.55" style="color: #28a745; font-weight: bold;">62.5%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Olympique Lyonnais vs Royale Union Saint-Gilloise  <small>(v2 · adjusted)</small></td>
-            <td data-value="60.76" style="color: #28a745; font-weight: bold;">60.8%</td>
-            <td data-value="58.5" style="color: #212529; font-weight: bold;">58.5%</td>
+            <td data-value="60.5" style="color: #28a745; font-weight: bold;">60.5%</td>
+            <td data-value="58.31" style="color: #212529; font-weight: bold;">58.3%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Levski Sofia vs Lillestrøm SK  <small>(v2 · adjusted)</small></td>
-            <td data-value="54.25" style="color: #212529; font-weight: bold;">54.2%</td>
-            <td data-value="57.75" style="color: #212529; font-weight: bold;">57.8%</td>
+            <td data-value="53.98" style="color: #212529; font-weight: bold;">54.0%</td>
+            <td data-value="57.53" style="color: #212529; font-weight: bold;">57.5%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Lech Poznań vs Ferencváros TC  <small>(v2 · adjusted)</small></td>
-            <td data-value="65.89" style="color: #28a745; font-weight: bold;">65.9%</td>
-            <td data-value="61.46" style="color: #28a745; font-weight: bold;">61.5%</td>
+            <td data-value="65.5" style="color: #28a745; font-weight: bold;">65.5%</td>
+            <td data-value="61.09" style="color: #28a745; font-weight: bold;">61.1%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Bournemouth vs FC Viktoria Plzeň  <small>(v2 · adjusted)</small></td>
-            <td data-value="60.12" style="color: #28a745; font-weight: bold;">60.1%</td>
-            <td data-value="58.35" style="color: #212529; font-weight: bold;">58.4%</td>
+            <td data-value="59.73" style="color: #212529; font-weight: bold;">59.7%</td>
+            <td data-value="58.29" style="color: #212529; font-weight: bold;">58.3%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Benfica vs OFI Crete  <small>(v2 · adjusted)</small></td>
-            <td data-value="70.87" style="color: #28a745; font-weight: bold;">70.9%</td>
-            <td data-value="61.07" style="color: #28a745; font-weight: bold;">61.1%</td>
+            <td data-value="70.92" style="color: #28a745; font-weight: bold;">70.9%</td>
+            <td data-value="60.97" style="color: #28a745; font-weight: bold;">61.0%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>Bayer 04 Leverkusen vs Beşiktaş JK  <small>(v2 · adjusted)</small></td>
-            <td data-value="74.1" style="color: #28a745; font-weight: bold;">74.1%</td>
-            <td data-value="65.81" style="color: #28a745; font-weight: bold;">65.8%</td>
+            <td data-value="74.08" style="color: #28a745; font-weight: bold;">74.1%</td>
+            <td data-value="65.78" style="color: #28a745; font-weight: bold;">65.8%</td>
         </tr>
         
         <tr data-liga="Europa League" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">Europa League</span></td>
             <td>AC Milan vs Sunderland  <small>(v2 · adjusted)</small></td>
-            <td data-value="63.61" style="color: #28a745; font-weight: bold;">63.6%</td>
-            <td data-value="60.06" style="color: #28a745; font-weight: bold;">60.1%</td>
+            <td data-value="63.78" style="color: #28a745; font-weight: bold;">63.8%</td>
+            <td data-value="60.32" style="color: #28a745; font-weight: bold;">60.3%</td>
         </tr>
         
         <tr data-liga="League One" data-data="10/12/2026" data-baixa-confianca="0">
             <td data-value="1796932800"><b>10/12/2026 20:00</b></td>
             <td><span class="badge-liga">League One</span></td>
             <td>Leicester City vs Sheffield Wednesday  <small>(v2 · adjusted)</small></td>
-            <td data-value="54.37" style="color: #212529; font-weight: bold;">54.4%</td>
-            <td data-value="56.65" style="color: #212529; font-weight: bold;">56.6%</td>
+            <td data-value="54.41" style="color: #212529; font-weight: bold;">54.4%</td>
+            <td data-value="56.36" style="color: #212529; font-weight: bold;">56.4%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 104" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1796978400"><b>11/12/2026 08:40</b></td>
+            <td><span class="badge-liga">Liga ID 104</span></td>
+            <td>Adelaide United vs Macarthur FC  <small>(v2 · adjusted)</small></td>
+            <td data-value="60.29" style="color: #28a745; font-weight: bold;">60.3%</td>
+            <td data-value="60.46" style="color: #28a745; font-weight: bold;">60.5%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 104" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1796985900"><b>11/12/2026 10:45</b></td>
+            <td><span class="badge-liga">Liga ID 104</span></td>
+            <td>Perth Glory vs Melbourne City  <small>(v2 · adjusted)</small></td>
+            <td data-value="56.66" style="color: #212529; font-weight: bold;">56.7%</td>
+            <td data-value="58.09" style="color: #212529; font-weight: bold;">58.1%</td>
+        </tr>
+        
+        <tr data-liga="Saudi Pro League" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1796989200"><b>11/12/2026 11:40</b></td>
+            <td><span class="badge-liga">Saudi Pro League</span></td>
+            <td>Al-Qadsiah vs Al-Fateh  <small>(v2 · adjusted)</small></td>
+            <td data-value="72.85" style="color: #28a745; font-weight: bold;">72.8%</td>
+            <td data-value="58.72" style="color: #212529; font-weight: bold;">58.7%</td>
+        </tr>
+        
+        <tr data-liga="Saudi Pro League" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797000600"><b>11/12/2026 14:50</b></td>
+            <td><span class="badge-liga">Saudi Pro League</span></td>
+            <td>Al-Kholood vs Al-Hilal  <small>(v2 · adjusted)</small></td>
+            <td data-value="76.57" style="color: #28a745; font-weight: bold;">76.6%</td>
+            <td data-value="63.57" style="color: #28a745; font-weight: bold;">63.6%</td>
+        </tr>
+        
+        <tr data-liga="Girabola" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797001200"><b>11/12/2026 15:00</b></td>
+            <td><span class="badge-liga">Girabola</span></td>
+            <td>Interclube Luanda vs FC Cabinda  <small>(v2 · adjusted)</small></td>
+            <td data-value="26.15" style="color: #212529; font-weight: bold;">26.1%</td>
+            <td data-value="32.79" style="color: #212529; font-weight: bold;">32.8%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 107" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797008400"><b>11/12/2026 17:00</b></td>
+            <td><span class="badge-liga">Liga ID 107</span></td>
+            <td>Antalyaspor vs Manisa FK  <small>(v2 · adjusted)</small></td>
+            <td data-value="56.61" style="color: #212529; font-weight: bold;">56.6%</td>
+            <td data-value="58.28" style="color: #212529; font-weight: bold;">58.3%</td>
+        </tr>
+        
+        <tr data-liga="Trendyol Super Lig" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797008400"><b>11/12/2026 17:00</b></td>
+            <td><span class="badge-liga">Trendyol Super Lig</span></td>
+            <td>Çorum FK vs Amedspor  <small>(v2 · adjusted)</small></td>
+            <td data-value="71.04" style="color: #28a745; font-weight: bold;">71.0%</td>
+            <td data-value="64.33" style="color: #28a745; font-weight: bold;">64.3%</td>
+        </tr>
+        
+        <tr data-liga="Ekstraklasa" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797008400"><b>11/12/2026 17:00</b></td>
+            <td><span class="badge-liga">Ekstraklasa</span></td>
+            <td>Wisła Płock vs Raków Częstochowa  <small>(v2 · adjusted)</small></td>
+            <td data-value="67.31" style="color: #28a745; font-weight: bold;">67.3%</td>
+            <td data-value="63.32" style="color: #28a745; font-weight: bold;">63.3%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 116" data-data="11/12/2026" data-baixa-confianca="1">
+            <td data-value="1797010200"><b>11/12/2026 17:30</b></td>
+            <td><span class="badge-liga">Liga ID 116</span></td>
+            <td>FC Bayern München vs 1. FC Nürnberg <span class="tag-baixa-confianca" title="Sem histórico entre as equipas e sem estatísticas de ambas — previsão pouco fiável">⚠️ sem dados</span> <small>(v2 · h2h)</small></td>
+            <td data-value="56.35" style="color: #6c757d; font-weight: bold;">56.4%</td>
+            <td data-value="58.6" style="color: #6c757d; font-weight: bold;">58.6%</td>
+        </tr>
+        
+        <tr data-liga="Saudi Pro League" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797010200"><b>11/12/2026 17:30</b></td>
+            <td><span class="badge-liga">Saudi Pro League</span></td>
+            <td>Al-Ittihad vs Al-Ahli  <small>(v2 · adjusted)</small></td>
+            <td data-value="72.18" style="color: #28a745; font-weight: bold;">72.2%</td>
+            <td data-value="65.19" style="color: #28a745; font-weight: bold;">65.2%</td>
+        </tr>
+        
+        <tr data-liga="2. Bundesliga" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797010200"><b>11/12/2026 17:30</b></td>
+            <td><span class="badge-liga">2. Bundesliga</span></td>
+            <td>Arminia Bielefeld vs 1. FC Kaiserslautern  <small>(v2 · adjusted)</small></td>
+            <td data-value="46.75" style="color: #212529; font-weight: bold;">46.8%</td>
+            <td data-value="50.93" style="color: #212529; font-weight: bold;">50.9%</td>
+        </tr>
+        
+        <tr data-liga="2. Bundesliga" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797010200"><b>11/12/2026 17:30</b></td>
+            <td><span class="badge-liga">2. Bundesliga</span></td>
+            <td>1. FC Magdeburg vs 1. FC Nürnberg  <small>(v2 · adjusted)</small></td>
+            <td data-value="63.38" style="color: #28a745; font-weight: bold;">63.4%</td>
+            <td data-value="60.71" style="color: #28a745; font-weight: bold;">60.7%</td>
+        </tr>
+        
+        <tr data-liga="Botola Pro" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797012000"><b>11/12/2026 18:00</b></td>
+            <td><span class="badge-liga">Botola Pro</span></td>
+            <td>Kawkab Athletic Club Marrakech vs Moghreb Atlético Tetuán  <small>(v2 · adjusted)</small></td>
+            <td data-value="31.54" style="color: #212529; font-weight: bold;">31.5%</td>
+            <td data-value="33.91" style="color: #212529; font-weight: bold;">33.9%</td>
+        </tr>
+        
+        <tr data-liga="Liga 3" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797012000"><b>11/12/2026 18:00</b></td>
+            <td><span class="badge-liga">Liga 3</span></td>
+            <td>CD Mafra vs Lusitano Ginásio Clube  <small>(v2 · adjusted)</small></td>
+            <td data-value="47.93" style="color: #212529; font-weight: bold;">47.9%</td>
+            <td data-value="52.82" style="color: #212529; font-weight: bold;">52.8%</td>
+        </tr>
+        
+        <tr data-liga="Superliga" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797012000"><b>11/12/2026 18:00</b></td>
+            <td><span class="badge-liga">Superliga</span></td>
+            <td>FC Universitatea Cluj vs CFR 1907 Cluj  <small>(v2 · adjusted)</small></td>
+            <td data-value="50.87" style="color: #212529; font-weight: bold;">50.9%</td>
+            <td data-value="54.41" style="color: #212529; font-weight: bold;">54.4%</td>
+        </tr>
+        
+        <tr data-liga="Austrian Bundesliga" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797013800"><b>11/12/2026 18:30</b></td>
+            <td><span class="badge-liga">Austrian Bundesliga</span></td>
+            <td>SC Austria Lustenau vs TSV Hartberg  <small>(v2 · adjusted)</small></td>
+            <td data-value="77.28" style="color: #28a745; font-weight: bold;">77.3%</td>
+            <td data-value="64.96" style="color: #28a745; font-weight: bold;">65.0%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 115" data-data="11/12/2026" data-baixa-confianca="1">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 115</span></td>
+            <td>Tottenham FC vs Charlton Athletic WFC <span class="tag-baixa-confianca" title="Sem histórico entre as equipas e sem estatísticas de ambas — previsão pouco fiável">⚠️ sem dados</span> <small>(v2 · h2h)</small></td>
+            <td data-value="56.29" style="color: #6c757d; font-weight: bold;">56.3%</td>
+            <td data-value="58.68" style="color: #6c757d; font-weight: bold;">58.7%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 115" data-data="11/12/2026" data-baixa-confianca="1">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 115</span></td>
+            <td>Everton vs Arsenal <span class="tag-baixa-confianca" title="Sem histórico entre as equipas e sem estatísticas de ambas — previsão pouco fiável">⚠️ sem dados</span> <small>(v2 · h2h)</small></td>
+            <td data-value="56.23" style="color: #6c757d; font-weight: bold;">56.2%</td>
+            <td data-value="58.63" style="color: #6c757d; font-weight: bold;">58.6%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 108" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 108</span></td>
+            <td>Vitesse vs Helmond Sport  <small>(v2 · adjusted)</small></td>
+            <td data-value="74.83" style="color: #28a745; font-weight: bold;">74.8%</td>
+            <td data-value="65.78" style="color: #28a745; font-weight: bold;">65.8%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 108" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 108</span></td>
+            <td>TOP Oss vs FC Eindhoven  <small>(v2 · adjusted)</small></td>
+            <td data-value="77.96" style="color: #28a745; font-weight: bold;">78.0%</td>
+            <td data-value="65.57" style="color: #28a745; font-weight: bold;">65.6%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 108" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 108</span></td>
+            <td>Roda JC Kerkrade vs FC Den Bosch  <small>(v2 · adjusted)</small></td>
+            <td data-value="72.4" style="color: #28a745; font-weight: bold;">72.4%</td>
+            <td data-value="65.06" style="color: #28a745; font-weight: bold;">65.1%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 108" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 108</span></td>
+            <td>Jong FC Utrecht vs RKC Waalwijk  <small>(v2 · adjusted)</small></td>
+            <td data-value="77.3" style="color: #28a745; font-weight: bold;">77.3%</td>
+            <td data-value="67.08" style="color: #28a745; font-weight: bold;">67.1%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 108" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 108</span></td>
+            <td>Jong Ajax vs MVV Maastricht  <small>(v2 · adjusted)</small></td>
+            <td data-value="79.51" style="color: #28a745; font-weight: bold;">79.5%</td>
+            <td data-value="67.23" style="color: #28a745; font-weight: bold;">67.2%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 108" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 108</span></td>
+            <td>Jong AZ Alkmaar vs NAC Breda  <small>(v2 · adjusted)</small></td>
+            <td data-value="83.34" style="color: #28a745; font-weight: bold;">83.3%</td>
+            <td data-value="67.18" style="color: #28a745; font-weight: bold;">67.2%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 108" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 108</span></td>
+            <td>Heracles Almelo vs FC Volendam  <small>(v2 · adjusted)</small></td>
+            <td data-value="82.36" style="color: #28a745; font-weight: bold;">82.4%</td>
+            <td data-value="66.16" style="color: #28a745; font-weight: bold;">66.2%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 108" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 108</span></td>
+            <td>FC Emmen vs Jong PSV Eindhoven  <small>(v2 · adjusted)</small></td>
+            <td data-value="70.08" style="color: #28a745; font-weight: bold;">70.1%</td>
+            <td data-value="64.06" style="color: #28a745; font-weight: bold;">64.1%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 108" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 108</span></td>
+            <td>De Graafschap vs FC Dordrecht  <small>(v2 · adjusted)</small></td>
+            <td data-value="71.2" style="color: #28a745; font-weight: bold;">71.2%</td>
+            <td data-value="62.42" style="color: #28a745; font-weight: bold;">62.4%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 108" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Liga ID 108</span></td>
+            <td>Almere City FC vs VVV-Venlo  <small>(v2 · adjusted)</small></td>
+            <td data-value="80.62" style="color: #28a745; font-weight: bold;">80.6%</td>
+            <td data-value="68.51" style="color: #28a745; font-weight: bold;">68.5%</td>
+        </tr>
+        
+        <tr data-liga="Challenger Pro League" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Challenger Pro League</span></td>
+            <td>Royal Excelsior Virton vs RFC Liège  <small>(v2 · adjusted)</small></td>
+            <td data-value="73.94" style="color: #28a745; font-weight: bold;">73.9%</td>
+            <td data-value="65.22" style="color: #28a745; font-weight: bold;">65.2%</td>
+        </tr>
+        
+        <tr data-liga="Challenger Pro League" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Challenger Pro League</span></td>
+            <td>KAS Eupen vs KAA Gent Reserve U23  <small>(v2 · adjusted)</small></td>
+            <td data-value="72.91" style="color: #28a745; font-weight: bold;">72.9%</td>
+            <td data-value="64.51" style="color: #28a745; font-weight: bold;">64.5%</td>
+        </tr>
+        
+        <tr data-liga="Ligue 2" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Ligue 2</span></td>
+            <td>US Boulogne Côte-d&#x27;Opale vs Rodez AF  <small>(v2 · adjusted)</small></td>
+            <td data-value="48.87" style="color: #212529; font-weight: bold;">48.9%</td>
+            <td data-value="53.58" style="color: #212529; font-weight: bold;">53.6%</td>
+        </tr>
+        
+        <tr data-liga="Ligue 2" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Ligue 2</span></td>
+            <td>Stade Lavallois vs USL Dunkerque  <small>(v2 · adjusted)</small></td>
+            <td data-value="51.61" style="color: #212529; font-weight: bold;">51.6%</td>
+            <td data-value="54.93" style="color: #212529; font-weight: bold;">54.9%</td>
+        </tr>
+        
+        <tr data-liga="Ligue 2" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Ligue 2</span></td>
+            <td>Nantes vs Annecy FC  <small>(v2 · adjusted)</small></td>
+            <td data-value="58.14" style="color: #212529; font-weight: bold;">58.1%</td>
+            <td data-value="58.95" style="color: #212529; font-weight: bold;">59.0%</td>
+        </tr>
+        
+        <tr data-liga="Ligue 2" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Ligue 2</span></td>
+            <td>Nancy vs Clermont Foot  <small>(v2 · adjusted)</small></td>
+            <td data-value="63.79" style="color: #28a745; font-weight: bold;">63.8%</td>
+            <td data-value="60.43" style="color: #28a745; font-weight: bold;">60.4%</td>
+        </tr>
+        
+        <tr data-liga="Ligue 2" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797015600"><b>11/12/2026 19:00</b></td>
+            <td><span class="badge-liga">Ligue 2</span></td>
+            <td>Guingamp vs Dijon  <small>(v2 · adjusted)</small></td>
+            <td data-value="59.33" style="color: #212529; font-weight: bold;">59.3%</td>
+            <td data-value="59.95" style="color: #212529; font-weight: bold;">60.0%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 102" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797017400"><b>11/12/2026 19:30</b></td>
+            <td><span class="badge-liga">Liga ID 102</span></td>
+            <td>US Salernitana 1919 vs Audace Cerignola  <small>(v2 · adjusted)</small></td>
+            <td data-value="53.06" style="color: #212529; font-weight: bold;">53.1%</td>
+            <td data-value="56.73" style="color: #212529; font-weight: bold;">56.7%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 102" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797017400"><b>11/12/2026 19:30</b></td>
+            <td><span class="badge-liga">Liga ID 102</span></td>
+            <td>FC Crotone vs Scafatese  <small>(v2 · adjusted)</small></td>
+            <td data-value="57.31" style="color: #212529; font-weight: bold;">57.3%</td>
+            <td data-value="58.48" style="color: #212529; font-weight: bold;">58.5%</td>
+        </tr>
+        
+        <tr data-liga="Segunda División" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797017400"><b>11/12/2026 19:30</b></td>
+            <td><span class="badge-liga">Segunda División</span></td>
+            <td>Almería vs Albacete Balompié  <small>(v2 · adjusted)</small></td>
+            <td data-value="52.3" style="color: #212529; font-weight: bold;">52.3%</td>
+            <td data-value="56.33" style="color: #212529; font-weight: bold;">56.3%</td>
+        </tr>
+        
+        <tr data-liga="Bundesliga" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797017400"><b>11/12/2026 19:30</b></td>
+            <td><span class="badge-liga">Bundesliga</span></td>
+            <td>Hamburger SV vs FC Schalke 04  <small>(v2 · adjusted)</small></td>
+            <td data-value="62.77" style="color: #28a745; font-weight: bold;">62.8%</td>
+            <td data-value="60.71" style="color: #28a745; font-weight: bold;">60.7%</td>
+        </tr>
+        
+        <tr data-liga="Ekstraklasa" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797017400"><b>11/12/2026 19:30</b></td>
+            <td><span class="badge-liga">Ekstraklasa</span></td>
+            <td>Legia Warszawa vs Pogoń Szczecin  <small>(v2 · adjusted)</small></td>
+            <td data-value="66.19" style="color: #28a745; font-weight: bold;">66.2%</td>
+            <td data-value="62.2" style="color: #28a745; font-weight: bold;">62.2%</td>
+        </tr>
+        
+        <tr data-liga="Pro League" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797018300"><b>11/12/2026 19:45</b></td>
+            <td><span class="badge-liga">Pro League</span></td>
+            <td>KRC Genk vs Oud-Heverlee Leuven  <small>(v2 · adjusted)</small></td>
+            <td data-value="55.0" style="color: #212529; font-weight: bold;">55.0%</td>
+            <td data-value="58.08" style="color: #212529; font-weight: bold;">58.1%</td>
+        </tr>
+        
+        <tr data-liga="Ligue 1" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797018300"><b>11/12/2026 19:45</b></td>
+            <td><span class="badge-liga">Ligue 1</span></td>
+            <td>AJ Auxerre vs Toulouse  <small>(v2 · adjusted)</small></td>
+            <td data-value="67.05" style="color: #28a745; font-weight: bold;">67.0%</td>
+            <td data-value="62.74" style="color: #28a745; font-weight: bold;">62.7%</td>
+        </tr>
+        
+        <tr data-liga="Serie A" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797018300"><b>11/12/2026 19:45</b></td>
+            <td><span class="badge-liga">Serie A</span></td>
+            <td>Udinese vs Frosinone  <small>(v2 · adjusted)</small></td>
+            <td data-value="64.47" style="color: #28a745; font-weight: bold;">64.5%</td>
+            <td data-value="59.96" style="color: #212529; font-weight: bold;">60.0%</td>
+        </tr>
+        
+        <tr data-liga="Liga ID 117" data-data="11/12/2026" data-baixa-confianca="1">
+            <td data-value="1797019200"><b>11/12/2026 20:00</b></td>
+            <td><span class="badge-liga">Liga ID 117</span></td>
+            <td>Paris FC vs Olympique de Marseille <span class="tag-baixa-confianca" title="Sem histórico entre as equipas e sem estatísticas de ambas — previsão pouco fiável">⚠️ sem dados</span> <small>(v2 · h2h)</small></td>
+            <td data-value="56.43" style="color: #6c757d; font-weight: bold;">56.4%</td>
+            <td data-value="58.73" style="color: #6c757d; font-weight: bold;">58.7%</td>
+        </tr>
+        
+        <tr data-liga="Botola Pro" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797019200"><b>11/12/2026 20:00</b></td>
+            <td><span class="badge-liga">Botola Pro</span></td>
+            <td>Wydad Sportive Témara vs Fath Union Sport  <small>(v2 · adjusted)</small></td>
+            <td data-value="25.57" style="color: #212529; font-weight: bold;">25.6%</td>
+            <td data-value="32.36" style="color: #212529; font-weight: bold;">32.4%</td>
+        </tr>
+        
+        <tr data-liga="La Liga" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797019200"><b>11/12/2026 20:00</b></td>
+            <td><span class="badge-liga">La Liga</span></td>
+            <td>Elche vs Sevilla  <small>(v2 · adjusted)</small></td>
+            <td data-value="64.93" style="color: #28a745; font-weight: bold;">64.9%</td>
+            <td data-value="62.22" style="color: #28a745; font-weight: bold;">62.2%</td>
+        </tr>
+        
+        <tr data-liga="Championship" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797019200"><b>11/12/2026 20:00</b></td>
+            <td><span class="badge-liga">Championship</span></td>
+            <td>Bolton Wanderers vs Wrexham  <small>(v2 · adjusted)</small></td>
+            <td data-value="52.95" style="color: #212529; font-weight: bold;">53.0%</td>
+            <td data-value="56.1" style="color: #212529; font-weight: bold;">56.1%</td>
+        </tr>
+        
+        <tr data-liga="Liga Portugal Betclic" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797020100"><b>11/12/2026 20:15</b></td>
+            <td><span class="badge-liga">Liga Portugal Betclic</span></td>
+            <td>Académico Viseu FC vs FC Arouca  <small>(v2 · adjusted)</small></td>
+            <td data-value="42.67" style="color: #212529; font-weight: bold;">42.7%</td>
+            <td data-value="48.06" style="color: #212529; font-weight: bold;">48.1%</td>
+        </tr>
+        
+        <tr data-liga="MLS" data-data="11/12/2026" data-baixa-confianca="0">
+            <td data-value="1797026400"><b>11/12/2026 22:00</b></td>
+            <td><span class="badge-liga">MLS</span></td>
+            <td>Vancouver Whitecaps vs St.Louis City  <small>(v2 · adjusted)</small></td>
+            <td data-value="68.22" style="color: #28a745; font-weight: bold;">68.2%</td>
+            <td data-value="61.15" style="color: #28a745; font-weight: bold;">61.1%</td>
         </tr>
         
                 </tbody>
